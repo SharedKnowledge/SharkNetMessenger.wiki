@@ -1,5 +1,6 @@
 # Built in five steps
-* [Step 1: Concept and API](./1-of-5)
+* [Step 0: Concept](./0-of-5)
+* [Step 1: API](./1-of-5)
 * [Step 2: Start Implementing](./2-of-5)
 * [Step 3: Shark Component](./3-of-5)
 * [Step 4: Testing](./4-of-5)
