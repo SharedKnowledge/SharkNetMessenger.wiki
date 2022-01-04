@@ -4,4 +4,3 @@ This project serves two goals:
 
 - It is a decentralized messenger which can provide highest – even (close to) paranoid – security constraints and can works even without any Internet access.
 
-[Javadoc](http://www.sharksystem.net/asap/javadocSharkMessenger/)
