@@ -1,6 +1,6 @@
 # General
 * [Project goals](./home)
-* [Javadoc](./home)
+* [Javadoc](http://www.sharksystem.net/asap/javadocSharkMessenger/)
 # Built in five steps
 * [Step 0: Concept](./0-of-5)
 * [Step 1: API](./1-of-5)
