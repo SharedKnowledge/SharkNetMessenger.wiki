@@ -8,8 +8,7 @@
 * [Step 5: GUI](./5-of-5)
 * [Javadoc](http://www.sharksystem.net/asap/javadocSharkMessenger/)
 
-# API & Links
-* [Java doc](http://www.sharksystem.net/asap/javadocSharkMessenger/)
+# Related projects
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)
 * [ASAPAndroid](https://github.com/SharedKnowledge/ASAPAndroid/wiki)
 * [SharkPKI](https://github.com/SharedKnowledge/SharkPKI/wiki)
