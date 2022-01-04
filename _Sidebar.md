@@ -1,4 +1,6 @@
-[Project goals](./home)
+# General
+* [Project goals](./home)
+* [Javadoc](./home)
 # Built in five steps
 * [Step 0: Concept](./0-of-5)
 * [Step 1: API](./1-of-5)
