@@ -1,11 +1,10 @@
-# Developer Guide
-1. [Concept](./Home)
-2. [Setup project](./Setup)
-3. [Initialize your application](./Initialize)
-4. [YourActivity extends ASAPActivity](./ASAPActivity)
-5. [using a singleton](./Singleton)
-5. [extra data](./ExtraData)
-5. [hub management](./HubManagement)
+# Built that app in five steps
+* [Step 1: Concept and API](./1-of-5)
+* [Step 2: Start Implementing](./2-of-5)
+* [Step 3: Shark Component](./3-of-5)
+* [Step 4: Testing](./4-of-5)
+* [Step 5: GUI](./5-of-5)
+
 # Docs & components
 * [Java doc](http://sharksystem.net/asap/javadocASAPAndroid/)
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)
