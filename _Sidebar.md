@@ -5,8 +5,12 @@
 * [Step 4: Testing](./4-of-5)
 * [Step 5: GUI](./5-of-5)
 
-# Docs & links
+# API & Links
 * [Java doc](http://www.sharksystem.net/asap/javadocSharkMessenger/)
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)
 * [ASAPAndroid](https://github.com/SharedKnowledge/ASAPAndroid/wiki)
 * [SharkPKI](https://github.com/SharedKnowledge/SharkPKI/wiki)
+
+# User Guide
+* Shark Messenger User Guide
+
