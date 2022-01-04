@@ -5,7 +5,8 @@
 * [Step 4: Testing](./4-of-5)
 * [Step 5: GUI](./5-of-5)
 
-# Docs & components
-* [Java doc](http://sharksystem.net/asap/javadocASAPAndroid/)
+# Docs & links
+* [Java doc](http://www.sharksystem.net/asap/javadocSharkMessenger/)
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)
-* [ASAPHub](https://github.com/SharedKnowledge/ASAPHub/wiki)
+* [ASAPAndroid](https://github.com/SharedKnowledge/ASAPAndroid/wiki)
+* [SharkPKI](https://github.com/SharedKnowledge/SharkPKI/wiki)
