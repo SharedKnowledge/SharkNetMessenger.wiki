@@ -17,4 +17,5 @@
 * Shark Messenger User Guide
 
 # Tests
+* [Step 5: GUI](./test_anleitung)
 
