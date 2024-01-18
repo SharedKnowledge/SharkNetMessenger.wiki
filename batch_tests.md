@@ -4,6 +4,10 @@ This page explains the test concept for load testing the messenger.
 Suppose you have two peers exchanging messages with each other. You would like to know if each message was send and received correctly. For this purpose you can create a .csv file with the wanted instructions. At the end of testing, you can create two log files for each peer.
 Those files are stored as .csv and contain important meta data for the transmitted and received messages. One can use these files to compare the send messages to the received ones.
 
+<p align="center">
+<img src="https://github.com/SharedKnowledge/SharkMessenger/blob/master/docsImages/testInOutFile.png" width="650" />
+</p>
+
 # File Structures
 For a single peer there are a total of 3 .csv files. One contains the instructions and the other ones log the results.
 
@@ -27,4 +31,3 @@ For the tx file:
 * sender,receiver,uri,id,creationTime,receivedTime
 
     * Before the logging of a channels dedicated messages, the received message count of the TestListener is written first.
-
