@@ -77,3 +77,100 @@ arguments in following order:
 ### example
 rmChannel Channel1
 
+#  PKI
+## ownerInfo
+Returns information about a specific peer.
+
+arguments in following order:
+* peer - peerID
+### example
+ownerInfo PeerName
+
+## numPeers
+Returns the number of known peers.
+
+arguments in following order:
+* owner - peerID
+### example
+numPeers PeerName
+
+## mkKeys
+Creates a new pair of RSA keys.
+
+This command requires no arguments.
+
+## keysTime
+Returns the time at which the RSA keys were created.
+
+arguments in following order:
+* peer - peerID
+### example
+keysTime PeerName
+
+## certByIssuer
+Returns all certificates from a specific issuer.
+
+arguments in following order:
+* issuer - peerID
+### example
+certByIssuer PeerName
+
+## certBySubject
+Returns all certificates from a specific subject.
+
+arguments in following order:
+* subject - peerID
+
+### example
+certBySubject PeerName
+
+## ia
+
+Returns the identity assurance of a specific peer.
+
+arguments in following order:
+* subject - peerID
+
+### example
+ia PeerName
+
+## getSF
+Returns the signing failure rate of a specific peer.
+
+arguments in following order:
+* subject - peerID
+
+### example
+getSF PeerName
+
+## setSF
+Sets the signing failure rate for a specific peer.
+
+arguments in following order:
+* subject - peerID
+* failureRate - int
+
+### example
+setSF PeerName 5
+
+## mkCredentialMsg
+Creates a credential message which can be send to another peer.
+
+This command requires no arguments.
+
+## exchCert
+Exchanges the certificates between two peers.
+
+arguments in following order:
+* subject - peerID
+
+### example
+exchCert PeerName
+
+## certPath
+Returns the path which a certificate took.
+arguments in following order:
+* subject - peerID
+
+### example 
+certPath PeerName
