@@ -15,6 +15,7 @@
 
 # User Guide
 * Shark Messenger User Guide
+* Command Page()
 
 # Tests
 * [Step 5: GUI](./test_anleitung)
