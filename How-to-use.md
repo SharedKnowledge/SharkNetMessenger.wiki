@@ -2,14 +2,14 @@
 
 After running the .jar file of the program you are greeted with a list of available commands. The available commands are limited to the main class used in the .jar file. By default this is the ProductionUI.
 
-You are now prompted to enter a command from the list. A command description is already present next to the command itself. For a more detailed explanation about what a command does visit the [**Command page**] of this wiki.
+You are now prompted to enter a command from the list. A command description is already present next to the command itself. For a more detailed explanation about what a command does visit the [Command Page](../Command-Page) of this wiki.
 
 Entering a command can be done in two different ways, although only one is accessible at the moment. The UI runs either in interactive or batch mode. By default the UI runs in batch mode and can not be changed for now.
 
 
 ## Interacting with the UI in batch mode
 
-Entering a command from the given list will often not be enough. Certain commands require arguments in a specific format. The exact arguments are listed in the [**Command page**] of this wiki. The general format is: 
+Entering a command from the given list will often not be enough. Certain commands require arguments in a specific format. The exact arguments are listed in the [Command Page](../Command-Page) of this wiki. The general format is: 
 
 command arg1 arg2 ... argN
 
