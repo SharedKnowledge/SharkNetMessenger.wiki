@@ -22,9 +22,22 @@ This command requires no arguments.
 
 # Messenger
 
+## sendMessage
+This command sends a message into a channel.
+
+arguments in following order:
+* channelIndex - int
+* sign - boolean
+* encrypt - boolean
+* message - String
+* receivers - String [comma seperated]
+
+### example
+sendMessage 1 false false Hello! Bob,Alice
+
 ## lsMessages
 This command lists all known messages of a channel.
- arguments in following order:
+arguments in following order:
 * channelIndex - int
 ### example
 lsMessages 1
