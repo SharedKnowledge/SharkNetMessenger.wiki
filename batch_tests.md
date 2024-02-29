@@ -38,12 +38,12 @@ First you need to create the .jar of the TestUI.java. Then you start the jar wit
 Use command [exec false] to execute all the commands. If you type [exec true] the command execution will wait for the user to press Enter before performing the next command.
 
 
-## File Structure
+## Example Case
 
 The file can be a normal .txt file. The general structure is: [command] space [argument1] space [argument2] space...[argumentN]. The next argument needs to be on a new line.
 If you want Alice and Bob to send Messages to each other, both Alice and Bob will need a separate file.
 
-### Example case:
+### Example sendMessageTest Alice and Bob:
 
 First create a channel with the command [mkChannel] it has the parameters:[URI][YourChannelName][boolean true = create channel even if another channel has the same URI already | boolean false = do not create new channel if another has the same URI already].
 If user Alice and Bob want to talk on the same channel they need to use the same URI, the channel name can be different. 
