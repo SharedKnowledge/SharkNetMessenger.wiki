@@ -31,3 +31,32 @@ For the tx file:
 * sender,receiver,uri,id,creationTime,receivedTime
 
     * Before the logging of a channels dedicated messages, the received message count of the TestListener is written first.
+
+## Detailed Usage
+
+First you need to create the .jar of the TestUI.java. Then you start the jar with the file path (java -jar SharkMessengerTestUI.jar C:\Users\Username\Documents\myBatchFile.txt). 
+Use command [exec false] to execute all the commands. If you type [exec true] the command execution will wait for the user to press Enter before performing the next command.
+
+
+## File Structure
+
+The file can be a normal .txt file. The general structure is: [command] space [argument1] space [argument2] space...[argumentN]. The next argument needs to be on a new line.
+If you want Alice and Bob to send Messages to each other, both Alice and Bob will need a separate file.
+
+### Example case:
+
+First create a channel with the command [mkChannel] it has the parameters:[URI][YourChannelName][boolean true = create channel even if another channel has the same URI already | boolean false = do not create new channel if another has the same URI already].
+If user Alice and Bob want to talk on the same channel they need to use the same URI, the channel name can be different. 
+
+Example: [mkChannel Channel1234 testChannel false]
+
+Then you need the command [openTCP] [PortNumber]. 
+If Alice used the command [openTCP] [PortNumberAlice] then Bob needs to connect with [connectTCP] [PortNumberAlice] [IPAdressOfAlice].
+
+Example: Alice: [openTCP 6666]. Bob: [connectTCP 6666 127.0.0.1]
+
+The command [sendMessageTest] will send Messages from one user to the other. It has the parameters: [repetitions][delayInMilliseconds][channelIndex][boolean true = signed][boolean true = encrypted][message][receivers]
+
+Example: [sendMessageTest 300 10 0 false false Message1 Bob]
+
+In the end you can save the test results with the command [saveTestResults][nameOfTheCSVFile]. 
