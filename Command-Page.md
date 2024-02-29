@@ -174,3 +174,92 @@ arguments in following order:
 
 ### example 
 certPath PeerName
+
+# Hub control
+## lsHubDescr
+List known hub information.
+
+This command requires no arguments.
+
+## addHubDescr
+Define a new asap hub by its hostname, port and if it supports multichannel.
+
+arguments in following order:
+* hubHost - String
+* hubPort - int
+* multiChannel - boolean
+### example
+addHubDescr hubHostName 2020 true
+
+## rmHubDescr
+Remove hub description from list.
+arguments in following order:
+* hubIndex - int
+
+## lsHubs
+List connected hubs.
+
+This command requires no arguments.
+## connectHub
+Connect to a hub.
+arguments in following order:
+* hubIndex - int
+
+# Test
+## openTCP
+This command opens a port for a peer to connect to over TCP/IP.
+arguments in following order:
+* port - int
+### example 
+openTCP 8080
+
+## closeTCP
+Close a TCP connection to another peer.
+
+arguments in following order:
+* port - int
+### example
+closeTCP 8080
+
+## connectTCP
+Connect to a host on given port number.
+
+arguments in following order:
+* port - int
+* host - String
+### example
+connectTCP 8080 localhost
+
+## sendMessageTest
+Send a specified amount of test messages with a specified delay.
+
+arguments in following order:
+* repetitions - int
+* delayInMillis - int
+* channelIndex - int
+* sign - boolean
+* encrypt - boolean
+* message - String
+* receivers - String [comma seperated]
+
+### example
+sendMessageTest 5 100 Channel1 false false Hello! Bob,Alice
+## resetTM
+This command resets all IDs and information about sent messages. Use thiswhen running multiple tests without interruptions. But make sure to save the test results before resetting.
+
+This command requires no arguments.
+## saveTestResults
+This command produces two csv verification files used for evaluating the test results. One for all sent and one for all received messages.
+arguments in following order:
+*testID - String
+
+### example
+saveTestResults Testrun1
+## exec
+This command starts executing all commands given by a String or File. The commands will be sequentialy executed in order.
+
+arguments in following order:
+* inSteps - boolean [If true, every other command execution waits for the user to press Enter before performing the next command.]
+
+### example
+exec true
