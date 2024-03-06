@@ -6,7 +6,7 @@ The SharkMessengerTestUI provides a tool for simple distributed load tests on th
 <p align="center">
 <img src="https://github.com/SharedKnowledge/SharkMessenger/blob/master/docsImages/testInOutFileUpdated.png" width="1000" />
 </p>
-
+<br/>
 
 # Test Script (optional)
 
@@ -14,15 +14,16 @@ The test script can be loaded as a .txt file when the program is started by pass
 
 >[command] [parameter1] [parameter2] ... <br/>
 [command] [parameter1] [parameter2] ... <br/>
-...
+... <br/>
 
+<br/>
 
 # Test Result Files
 
 The test results can be saved in the form of two .csv files per peer in the same folder in which the executed program is located. 
 When saving, an id of the corresponding test run can be given. <br/>
 
-#### [testid]\_tx\_[peername].csv (OUT)
+### [testid]\_tx\_[peername].csv (OUT)
 This file saves the sender, recipient, uri and the message id of all sent messages. The id's of the messages are unique for each (testrun, uri) and increment witch each further message. Example below. <br/>
 <br/>
 >sender,receiver,uri,id <br/>
@@ -31,8 +32,9 @@ alice,bob,test://t1,2  <br/>
 alice,bob,test://t1,3  <br/>
 alice,bob,test://t1,4  <br/>
 alice,bob,test://t1,5  <br/>
+<br/>
 
-#### testid]\_rx\_[peername].csv (IN)
+### testid]\_rx\_[peername].csv (IN)
 This file stores the sender, recipient, uri, message id, creation time and the received time of a received message. For each uri it also contains a line with the total number of messages received in this channel.This total number per channel is counted by the listener whereas the following lines with the information about each message come from actually saved messages in the the data storage. Example below. <br/>
 <br/>
 >sender,receiver,uri,id,creationTime,receivedTime  <br/>
@@ -43,6 +45,7 @@ alice,bob,test://t1,3,1709721342065,1709721342161 <br/>
 alice,bob,test://t1,4,1709721342070,1709721342170 <br/>
 alice,bob,test://t1,5,1709721342076,1709721342176 <br/>
 
+<br/>
 
 # Relevant commands for testing
 
@@ -78,7 +81,8 @@ The parameter testid determines the name of the files (see result). <br/><br/>
 deleted. <br/>
 (to reset the status of this session, removeChannel needs to be implemented - better restart and delete the folder "sharkMessengerDataStorage" for reset)
   
-  
+<br/>
+ 
 # How to test distribuited 
     
 ### Manually without script:
@@ -100,6 +104,7 @@ The .csv files are now saved under the names "testRun1_tx_Alice.csv", "testRun1_
 7. Evaluate results <br/>
 By comparing the files txAlice - rxBob and txBob - rxAlice, you can now check which messages were successfully received and which were not.
 
+<br/>
 
 ### Automatically with script:
 	
@@ -118,6 +123,7 @@ Or "exec false" on both peers and conform each command execution with enter.
 5. Save and evaluate results <br/>
 (see manually) 
 
+<br/>
 
 # From distributed to unit tests
 	
