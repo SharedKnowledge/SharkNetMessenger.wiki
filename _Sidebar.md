@@ -19,5 +19,5 @@
 * [Command Page](./Command-Page)
 
 # Tests
-* [Batch Tests](./batch_tests)
+* [Test Tool Usage](./batch_tests)
 
