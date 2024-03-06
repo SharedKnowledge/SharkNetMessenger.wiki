@@ -19,6 +19,5 @@
 * [Command Page](./Command-Page)
 
 # Tests
-* [Step 5: GUI](./test_anleitung)
 * [Batch Tests](./batch_tests)
 
