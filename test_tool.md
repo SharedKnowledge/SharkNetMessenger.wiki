@@ -4,7 +4,7 @@ This section explains the test tool and describes how to use it.
 The SharkMessengerTestUI provides a tool for simple distributed load tests on the exchange of messages via a TCP connection between two peers (Alice and Bob in the following). The test procedure can be defined either manually by entering commands or automatically by a test script. At the end of a test run, log files with information about all sent and received messages can be created on both sides. These can be used to check whether all messages sent by Alice were correctly received by Bob. In case a bug occured the test scenario can be reproduced in a unit test for easier debugging. The test concept is shown by the following picture.
 
 <p align="center">
-<img src="https://github.com/SharedKnowledge/SharkMessenger/blob/master/docsImages/testInOutFile.png" width="650" />
+<img src="https://github.com/SharedKnowledge/SharkMessenger/blob/master/docsImages/testInOutFileUpdated.png" width="1000" />
 </p>
 
 
@@ -12,7 +12,7 @@ The SharkMessengerTestUI provides a tool for simple distributed load tests on th
 
 The test script can be loaded as a .txt file when the program is started by passing the script path as a parameter. This parameter is optional, if it is not specified, the program is started without a test script. The script contains the commands to be executed and their parameters. One command per line, commands and all parameters are separated by spaces as in the following example.
 
-[command] [parameter1] [parameter2] ... <br/>
+>[command] [parameter1] [parameter2] ... <br/>
 [command] [parameter1] [parameter2] ... <br/>
 ...
 
@@ -23,31 +23,44 @@ The test results can be saved in the form of two .csv files per peer in the same
 When saving, an id of the corresponding test run can be given. <br/>
 
 #### [testid]\_tx\_[peername].csv (OUT)
-This file saves the sender, recipient, uri and the message id of all sent messages. The id's of the messages are unique for each (testrun, uri) and increment witch each further message. <br/>
+This file saves the sender, recipient, uri and the message id of all sent messages. The id's of the messages are unique for each (testrun, uri) and increment witch each further message. Example below. <br/>
+<br/>
+>sender,receiver,uri,id <br/>
+alice,bob,test://t1,1  <br/>
+alice,bob,test://t1,2  <br/>
+alice,bob,test://t1,3  <br/>
+alice,bob,test://t1,4  <br/>
+alice,bob,test://t1,5  <br/>
 
 #### testid]\_rx\_[peername].csv (IN)
-This file stores the sender, recipient, uri, message id, creation time and the received time 
-of a received message. For each uri it also contains a line with the total number of messages received in this channel.
-This total number per channel is counted by the listener whereas the following lines with the information about each message come from 
-actually saved messages in the the data storage. 
+This file stores the sender, recipient, uri, message id, creation time and the received time of a received message. For each uri it also contains a line with the total number of messages received in this channel.This total number per channel is counted by the listener whereas the following lines with the information about each message come from actually saved messages in the the data storage. Example below. <br/>
+<br/>
+>sender,receiver,uri,id,creationTime,receivedTime  <br/>
+Listener : Total messages for test://t1: 5        <br/>
+alice,bob,test://t1,1,1709721342055,1709721342090 <br/>
+alice,bob,test://t1,2,1709721342061,1709721342161 <br/>
+alice,bob,test://t1,3,1709721342065,1709721342161 <br/>
+alice,bob,test://t1,4,1709721342070,1709721342170 <br/>
+alice,bob,test://t1,5,1709721342076,1709721342176 <br/>
+
 
 # Relevant commands for testing
 
 ### exec [in steps: boolean]
-The execute method is used to execute a test script loaded at program start. The parameter ("true" or "false") decides whether the 
+>The execute method is used to execute a test script loaded at program start. The parameter ("true" or "false") decides whether the 
 execution of each command from the script must be confirmed with enter. <br/><br/> 
     
 ### openTCP [port]
-By executing this command the peer offers a connection on the corresponding port number. <br/><br/> 
+>By executing this command the peer offers a connection on the corresponding port number. <br/><br/> 
     
 ### connectTCP [port] [host name]
-By executing this command, you can connect to an open port of an offering peer. <br/><br/> 
+>By executing this command, you can connect to an open port of an offering peer. <br/><br/> 
  
 ### closeTCP [port]
-When this command is executed, no more new connections are accepted on the given port. <br/><br/> 
+>When this command is executed, no more new connections are accepted on the given port. <br/><br/> 
    
 ### sendMessageTest [repetitions] [delay] [channel index] [sign] [encript] [message] [receivers]
-This command wraps the sendMessage command, extends it with the repetitions and delay parameters and ensures that all outgoing messages are logged. <br/>
+>This command wraps the sendMessage command, extends it with the repetitions and delay parameters and ensures that all outgoing messages are logged. <br/>
 [repetitions] determines how often the message should be sent <br/>
 [delay] determines how much time (in milliseconds) to wait before each transmission <br/>
 [channel index] determines the channel by its index (command: lsChannel shows all channels; index starting with 0) <br/>
@@ -57,11 +70,11 @@ This command wraps the sendMessage command, extends it with the repetitions and 
 [receivers] determines the receiver(s) (multiple receivers separated by a comma) <br/><br/> 
       
 ### saveTestResuts [test id]
-When this command is executed, the .csv files with the test results of this peer are created.
+>When this command is executed, the .csv files with the test results of this peer are created.
 The parameter testid determines the name of the files (see result). <br/><br/> 
    
 ### resetTM
-When this command is executed, the logs for the messages sent and received in the program (not the csv files) are deleted. 
+>When this command is executed, the logs for the messages sent and received in the program (not the csv files) are deleted. 
 deleted. <br/>
 (to reset the status of this session, removeChannel needs to be implemented - better restart and delete the folder "sharkMessengerDataStorage" for reset)
   
