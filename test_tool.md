@@ -22,10 +22,10 @@ The test script can be loaded as a .txt file when the program is started by pass
 The test results can be saved in the form of two .csv files per peer in the same folder in which the executed program is located. 
 When saving, an id of the corresponding test run can be given. <br/>
 
-#### [testid]\_tx\_[peername].csv 
+#### [testid]\_tx\_[peername].csv (OUT)
 This file saves the sender, recipient, uri and the message id of all sent messages. The id's of the messages are unique for each (testrun, uri) and increment witch each further message. <br/>
 
-#### testid]\_rx\_[peername].csv 
+#### testid]\_rx\_[peername].csv (IN)
 This file stores the sender, recipient, uri, message id, creation time and the received time 
 of a received message. For each uri it also contains a line with the total number of messages received in this channel.
 This total number per channel is counted by the listener whereas the following lines with the information about each message come from 
