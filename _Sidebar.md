@@ -18,6 +18,6 @@
 * [How to use](./How-to-use)
 * [Command Page](./Command-Page)
 
-# Tests
-* [Test Tool Usage](./test_tool)
+# Distributed Tests
+* [Test Tool](./test_tool)
 
