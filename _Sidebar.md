@@ -18,7 +18,7 @@
 * [How to use](./How-to-use)
 * [Command Page](./Command-Page)
 
-# Command Line Interface (CLI) - User Guide
+# CLI - User Guide
 * TODO
 
 # Distributed Tests
