@@ -18,6 +18,9 @@
 * [How to use](./How-to-use)
 * [Command Page](./Command-Page)
 
+# Command Line Interface (CLI) - User Guide
+* TODO
+
 # Distributed Tests
 * [Test Tool](./test_tool)
 
