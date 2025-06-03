@@ -1,5 +1,5 @@
 # General
-This page serves as the user's manual to use the program stored in the package src/ASAPEngineTestSuite.
+This page serves as a user manual to use the program stored in the package src/ASAPEngineTestSuite.
 
 ---
 ## Introduction to version 1.0
@@ -52,6 +52,5 @@ It is then recommended to archive the test host directory, in order to store tes
 
 It is regarded as a success if both log files of each peer reach the test host. As of June 2025, the evaluation and detailed analyses of the logs are left to the user. This page will be updated in the case of the release of an evaluation helper tool.
 
-
-
+//tbc
 
