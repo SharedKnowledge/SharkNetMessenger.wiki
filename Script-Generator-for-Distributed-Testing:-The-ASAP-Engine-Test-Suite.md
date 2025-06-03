@@ -59,7 +59,8 @@ The script generator requires the following parameters as input:
 - the host IP address
 - scenario index (As of June 2025 only 0 and 1 are implemented (See [Introduction](#Introduction) above).
 - peer count
-- size of file to be transferred in the test scenario (numerical value and unit seperated by a space)
+- numerical size of file to be transferred in the test scenario 
+- the unit of the file size (currently supported units: Bytes, KB, MB, GB)
 - name of the aforementioned file
 
 to generate the following:
@@ -68,6 +69,7 @@ to generate the following:
 - Host command list to distribute the test scenarios
 - Wrapper peer command list to send IP address and receive the test scenarios
 - Wrapper peer command list to send the subject peer logs to host
+- A file with the specified size and name, if no file under the given name exists in the directory root.
 
 There are currently two supported ways of providing input.
 ---
@@ -76,13 +78,21 @@ The first option is to provide the path to a file containing the parameters in t
 ```
 key : value
 ```
-The generator parses the file and assigns the correct test parameters. 
+The generator parses the file and assigns the correct test parameters. The listing order of the parameters is irrelevant.
 
 #### Alternative 2:
 Another way to input parameters is to pass them as command line arguments while calling the program on the console.
+This variant requires the parameters to be passed in a certain order, which matches the order listed under the header [Input](#Input).
+An example program call on the console should look like:
+```
+java -jar ScriptGenerator.jar localhost 1 4 200 MB testFile.txt
+```
+Due to the fixed order, it is not possible to skip an intermediate parameter in this variant. However, a parameter can be left empty if no other parameters follow it. (A more robust input handling algorithm will be implemented.)
+
+```ÈXAMPLE``` //TODO
 
 
-Regardless of which way the input is provided, missing information will be replaced by default values.
+In any case, if information is detected as missing, it will be replaced by default values.
 
 ### The default values are:
 |**Parameter**|**Value**|
