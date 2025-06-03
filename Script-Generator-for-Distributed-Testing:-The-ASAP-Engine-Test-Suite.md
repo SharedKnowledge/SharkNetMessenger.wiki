@@ -2,7 +2,7 @@
 This page serves as a user manual to use the program stored in the package src/ASAPEngineTestSuite.
 
 ---
-## Introduction to version 1.0
+## Introduction
 The script generator's main goal is the output of command lists for test actors to execute. At the moment the generator covers two network topologies using TCP, namely the star and chain formations. The former consists of a central node communicating directly with other nodes. In the latter all peers except for the first peer connect only to the previous peer, forming a linear path spanning over all of the nodes.
 
 ## Test Structure:
