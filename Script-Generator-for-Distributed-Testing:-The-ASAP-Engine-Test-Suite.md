@@ -32,7 +32,7 @@ The first phase is the communication between the test host and the wrapper peers
 - The gossip protocol ensures that every node receives each file containing the IP addresses of a test participant.
 > *Note: It is not necessary in every scenario that all peers are provided with each address. The wrapper peer is responsible for passing the right file name onto the subject peer to guarantee the correct execution.*
 
-- The host on the other hand, sends all of the command lists of the scenarios the wrapper peers and the test subject peers will execute.
+- The host, on the other hand, sends all of the command lists of the scenarios the wrapper peers and the test subject peers will execute.
 - As soon as the file transfer is completed on both sides, the first phase concludes.
 - The host and the wrappers stay active during the upcoming phases.
 
@@ -52,5 +52,46 @@ It is then recommended to archive the test host directory, in order to store tes
 
 It is regarded as a success if both log files of each peer reach the test host. As of June 2025, the evaluation and detailed analyses of the logs are left to the user. This page will be updated in the case of the release of an evaluation helper tool.
 
-//tbc
+# Script Generator: Structure and usage
+## Usage
+### Input
+The script generator requires the following parameters as input:
+- the host IP address
+- scenario index (As of June 2025 only 0 and 1 are implemented (See [Introduction](#Introduction) above).
+- peer count
+- size of file to be transferred in the test scenario (numerical value and unit seperated by a space)
+- name of the aforementioned file
 
+to generate the following:
+### Output
+- the specific test scenario customised to each peer
+- Host command list to distribute the test scenarios
+- Wrapper peer command list to send IP address and receive the test scenarios
+- Wrapper peer command list to send the subject peer logs to host
+
+There are currently two supported ways of providing input.
+---
+#### Alternative 1:
+The first option is to provide the path to a file containing the parameters in the form of
+```
+key : value
+```
+The generator parses the file and assigns the correct test parameters. 
+
+#### Alternative 2:
+Another way to input parameters is to pass them as command line arguments while calling the program on the console.
+
+
+Regardless of which way the input is provided, missing information will be replaced by default values.
+
+### The default values are:
+|**Parameter**|**Value**|
+|---|:---:|
+|Host IP address| localhost | 
+|Scenario Index| 0 (TCP, star topology)|
+|Peer Count| 5 |
+|File Size (num) | 100 |
+|File Size (unit) | KB |
+|File Name | 100KB.txt|
+
+//tbc
