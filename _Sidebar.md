@@ -23,4 +23,5 @@
 
 # Distributed Tests
 * [Test Tool](./test_tool)
+* [Script Generator for Distributed Testing]()
 
