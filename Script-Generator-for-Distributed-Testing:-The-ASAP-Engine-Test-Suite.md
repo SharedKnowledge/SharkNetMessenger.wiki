@@ -6,15 +6,41 @@ This page serves as a user manual to use the program stored in the package src/A
 The script generator's main goal is the output of command lists for test actors to execute. At the moment the generator covers two network topologies using TCP, namely the star and chain formations. The former consists of a central node communicating directly with other nodes. In the latter all peers, except for the first peer, connect to the previous peer, forming a linear path spanning over all of the nodes.
 
 ## Test Structure:
+### Terminology:
+#### Test Scenario Script:
+A list of commands that are executed by the primary actors of the test scenarios. A test script is a text file containing a list of commands to be passed to the SharkNetMessenger CLI.
+
+> Note: Commands passed this way will be executed in a cascade. No interference is possible due to the speed of execution.
+##### Example script:
+```
+sendMessage HelloWorld
+openTCP 9999
+connectTCP 123.4.56.000 4444
+lsMessages
+closeTCP 9999
+exit
+```
+###  Messenger Log:
+The SharkNetMessenger provides users with an interactive command-line interface. For testing and evaluation purposes, we redirect standard output to a file called the 'messenger log'.
+
+>Example usage:
+```sh
+cat runScenarioAlice.txt | java -jar SharkNetMessenger.jar Alice 2 > snm_Alice.txt
+```
+> Firstly, the scenario scripts are piped as command line arguments. Secondly, the messenger's output is redirected to a text file.
+
+### ASAP Log:
+This log is created and written to by the messenger process by the [ASAP Engine](link). It keeps track of the processes regarding the ASAP Peers, the ASAP hub, SharkPKI and all communications. For more detail on the ASAP/Shark Protocol, visit []() (this is a nice way of saying i dont know). 
+It is part of the resulting test evaluation. 
 ### Actors and Roles
 The test is intended to contain three main types of actors.
 #### 1. Test Host
-The test host is the entity responsible for the distribution of necessary information such as IP addresses and scenario scripts containing the commands to be executed by the wrapper and subject peers. The host also collects the ASAP Engine and SharkNetMessenger logs when a  test run concludes.
+The test host is the entity responsible for the generation of the test scripts and distribution of necessary information such as IP addresses and scenario scripts containing the commands to be executed by the wrapper and subject peers. The host also collects the ASAP Engine and SharkNetMessenger logs when a  test run concludes.
 
 #### 2. Peer Wrapper
 The peer wrapper is the entity, which is responsible for filtering the correct scenario to be passed to the subject peer and sequentially the collection of the ASAP and SharkNetMessenger logs of the peer under its responsibility, to be forwarded to the test host. There is one wrapper peer folder per subject peer.
 
-#### 3. Test subject peers (P1-Pn)
+#### 3. Primary test actor Peers (P1-Pn)
 The subject peers are the nodes which execute the test scenarios. The logs they produce during the execution of the scenario make up the result of each test.
 
 In addition to the communication between the subject peers, the file transfer between the wrapper peers and the test host also carry out the file transfer using SharkNetMessenger.
@@ -89,11 +115,9 @@ java -jar ScriptGenerator.jar localhost 1 4 200 MB testFile.txt
 ```
 Due to the fixed order, it is not possible to skip an intermediate parameter in this variant. However, a parameter can be left empty if no other parameters follow it. (A more robust input handling algorithm will be implemented.)
 
-```ÈXAMPLE``` //TODO
-
+```EXAMPLE``` //TODO
 
 In any case, if information is detected as missing, it will be replaced by default values.
-
 ### The default values are:
 |**Parameter**|**Value**|
 |---|:---:|
@@ -103,5 +127,3 @@ In any case, if information is detected as missing, it will be replaced by defau
 |File Size (num) | 100 |
 |File Size (unit) | KB |
 |File Name | 100KB.txt|
-
-//tbc
