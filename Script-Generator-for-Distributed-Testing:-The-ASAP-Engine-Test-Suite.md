@@ -67,9 +67,17 @@ It is then recommended to archive the test host directory, in order to store tes
 
 It is regarded as a success if both log files of each peer reach the test host. As of August 2025, the evaluation and detailed analysis of the logs are left to the user. This page will be updated in the case of the release of an evaluation helper tool.
 # Script Generator: Components and Usage
-## ==Creating the Executable:==
-//TODO
-After the execution of this script, an executable artefact will be created. 
+## Creating the Executable:
+The executable .jar file can be generated with the following script:
+```sh
+rm -rf bin
+mkdir bin
+javac -d bin $(find src/ASAPEngineTestSuite -name "*.java")
+echo "Manifest-Version: 1.0" > manifest.mf
+echo "Main-Class: asapEngineTestSuite.TestScriptOutput" >> manifest.mf
+jar cfm scriptgenerator.jar manifest.mf -C bin .
+rm manifest.mf
+```                
 ## Input
 The script generator requires the following parameters as input:
 - the host IP address
