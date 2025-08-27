@@ -68,7 +68,7 @@ It is then recommended to archive the test host directory, in order to store tes
 It is regarded as a success if both log files of each peer reach the test host. As of August 2025, the evaluation and detailed analysis of the logs are left to the user. This page will be updated in the case of the release of an evaluation helper tool.
 # Script Generator: Components and Usage
 ## Creating the Executable:
-The executable .jar file can be generated with the following script:
+The executable .jar file can be generated with the following script (UNIX): 
 ```sh
 rm -rf bin
 mkdir bin
