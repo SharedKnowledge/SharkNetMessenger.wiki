@@ -22,7 +22,7 @@ exit
 ###  Messenger Log:
 The SharkNetMessenger provides users with an interactive command-line interface. For testing and evaluation purposes, we redirect standard output to a file called the 'messenger log'.
 ### ASAP Log:
-This log is created and written to by the messenger process by the [ASAP Engine](https://github.com/SharedKnowledge/ASAPJava/wiki). It keeps track of the processes regarding the ASAP Peers, the ASAP hub, SharkPKI and all communication operations and will be evaluated after the test.
+This log is created and written to by the messenger process by the [ASAP](https://github.com/SharedKnowledge/ASAPJava/wiki) Engine. It keeps track of the processes regarding the ASAP Peers, the ASAP hub, SharkPKI and all communication operations and will be evaluated after the test.
 ### Actors and Roles
 The test is intended to contain three main types of actors.
 #### 1. Test Host
