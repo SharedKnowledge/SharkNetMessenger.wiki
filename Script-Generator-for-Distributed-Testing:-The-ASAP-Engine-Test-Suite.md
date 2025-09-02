@@ -223,7 +223,7 @@ netsh interface ip show address "Ethernet" | findstr "IP Address" > ipAddress_P1
 
 ```
 ## Step 1:
--  Generate the script generator according to the [instructions]([[#Creating the executable]]).
+-  Generate the script generator according to the [instructions](#Creating-the-executable).
 - Determine the input parameters and either create a file or pass them as command line arguments.
 - Run the script generator with preferred input
 - Create the file with the node's IP address. 
