@@ -22,8 +22,7 @@ exit
 ###  Messenger Log:
 The SharkNetMessenger provides users with an interactive command-line interface. For testing and evaluation purposes, we redirect standard output to a file called the 'messenger log'.
 ### ASAP Log:
-This log is created and written to by the messenger process by the [ASAP Engine](link). It keeps track of the processes regarding the ASAP Peers, the ASAP hub, SharkPKI and all communication operations. For more detail on the ASAP/Shark Protocol, visit [this page]() (==LINK HERE==). 
-It is part of the resulting test evaluation. 
+This log is created and written to by the messenger process by the [ASAP Engine](https://github.com/SharedKnowledge/ASAPJava/wiki). It keeps track of the processes regarding the ASAP Peers, the ASAP hub, SharkPKI and all communication operations and will be evaluated after the test.
 ### Actors and Roles
 The test is intended to contain three main types of actors.
 #### 1. Test Host
@@ -224,7 +223,7 @@ netsh interface ip show address "Ethernet" | findstr "IP Address" > ipAddress_P1
 
 ```
 ## Step 1:
--  Generate the script generator according to the [instructions]([[#==Creating the executable ==]]).
+-  Generate the script generator according to the [instructions]([[#Creating the executable]]).
 - Determine the input parameters and either create a file or pass them as command line arguments.
 - Run the script generator with preferred input
 - Create the file with the node's IP address. 
