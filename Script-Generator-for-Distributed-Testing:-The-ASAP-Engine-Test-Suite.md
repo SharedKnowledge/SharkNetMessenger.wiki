@@ -191,7 +191,7 @@ key : value
 ```
 The generator parses the file and assigns the correct test parameters. 
 The listing order of the parameters is irrelevant.
-For possible keys: see the table of [default values]([[#Variant 1 Default Values]]).
+For possible keys: see the table of [default values](#Variant-1-Default-Values).
 #### Variant 3: Command line arguments
 Another way to input parameters is to pass them as command line arguments while calling the program on the console.
 This variant requires the parameters to be passed in a certain order, which matches the order listed under [Input](#Input).
