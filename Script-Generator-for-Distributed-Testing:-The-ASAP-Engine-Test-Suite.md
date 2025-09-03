@@ -161,7 +161,7 @@ peerIndex=$(echo "$peerName" | sed 's/[^0-9]*//g')
 previousPeerindex=$((peerIndex - 1))  
 targetIPAddress=$(cat IPAddress_"$previousPeerindex".txt)  
   
-sed -i "s/FILLER/$targetIPAddress/g" scenarioScriptP"$peerIndex".txt
+sed -i "s/FILLER_PREVIOUS_PEER/$targetIPAddress/g" scenarioScriptP"$peerIndex".txt
 ```
 Afterwards the file is ready for further use.
 #### Content File:
