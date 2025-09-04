@@ -216,7 +216,7 @@ on macOS:
 ipconfig getifaddr en0 > ipAddress_P1.txt
 
 on Linux: 
-ip -4 addr show en0 | grep -oP 'inet \K[\d.]+' > ipAddress_P1.txt
+ip -4 addr show eno1 | grep -oP 'inet \K[\d.]+' > ipAddress_P1.txt
 
 on Windows:
 netsh interface ip show address "Ethernet" | findstr "IP Address" > ipAddress_P1.txt
