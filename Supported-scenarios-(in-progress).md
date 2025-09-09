@@ -1,4 +1,33 @@
-# TCP Kette
+# Introduction
+This is a list of core and combined scenarios for the automated distributed testing of SharkNetMessenger. 
+
+## TCP Chain
+
+### Core Scenarios
+| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result |
+| --------- | ---------- | --------| --------------- | --------------- | ------------- |
+|CoreA1 | 2 | char / file | - Peer B opens a TCP port <br> - Peer A connects to Peer B on this port <br> - Peer A sends a message | Peer B receives the message | | 
+|CoreA2 | 2 | char / file | - Peer A opens a TCP port <br> - Peer B connects to Peer A on this port <br> - Peer B sends a message | Peer A receives the message | | 
+|CoreB1 | 2 | char / file |- Peer A sends a message <br> - Peer B opens a TCP port <br> - Peer A connects to Peer B through this port <br> | Peer B receives the message | | 
+|CoreB2 | 2 | char / file |- Peer B sends a message <br> - Peer A opens a TCP port <br> - Peer B connects to Peer A through this port <br> | Peer A receives the message | | 
+
+### Combined Scenarios
+The action sequences of the integrated core scenarios will be referred to by the names of the scenarios.
+| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result |
+| --------- | ---------- | --------| --------------- | --------------- | ------------- |
+|CoreA1_Dis | 2 | char/file | [Core_A1](#TCP_Chain#Core_Scenarios), A disconnects from B,  [Core_A1](#Core_Scenarios). | B receives the message. |
+|CoreA2-Dis | 2 | char/file |  [Core_A2](#TCP_Chain#Core_Scenarios), B disconnects from A,  [Core_A2](#Core_Scenarios). | A receives the message. |
+|CoreB1-Dis | 2 | char / file | [Core_B1](#TCP_Chain#Core_Scenarios), A disconnects from B, [Core_B1](#Core_Scenarios). | B receives the message. |
+|CoreB2-Dis | 2 | char / file | [Core_B2](#TCP_Chain#Core_Scenarios), B disconnects from A, [Core_B2](#Core_Scenarios). | A receives the message.|
+tbc
+
+## Hub
+### Core Scenarios
+| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result |
+| --------- | ---------- | --------| --------------- | --------------- | ------------- |
+|hubHost|1|-|Peer 0 (Host) starts the hub in a separate process|The hub is ready for use.|-|
+|Hub_CoreA1 | 2 | char/file | -hubHost <br> - Peer A connects to the Hub <br> - Peer B connects to the Hub. | Peer A and Peer B have an encounter through the Hub. | |
+
 
 | Test #    | Peer Count | File Size | Ablauf                                                                                                                                                                    | Ergebnis |
 | --------- | ---------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
@@ -11,7 +40,7 @@
 # Hub
 
 | Test # | Peer count | File Size | Ablauf                                                                                                                                                                                                                                                      |
-| ------ | ---------- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------ | ---------- | --------- | ----------------------------------------------------------------------------------------------------------- |
 | hub_1      | 3          | 200 kB    | - Host startet einen Hub<br>- alle Peers  verbinden sich mit dem Hub<br>- Ein Peer sendet eine Nachricht<br>                                                                                                                                                |
 | hub_2      | 3          | 200 kB    | - Host startet Hub<br>- Peer 1 verbindet sich mit dem Hub<br>- Peer 1 sendet eine Nachricht<br>- alle Peers verbinden sich mit Peer 1                                                                                                                       |
 | hub_3      | 3          | 200 kB    | - Host startet einen Hub<br>- Peer 1 verbindet sich mit dem Hub<br>- Peer 1 sendet eine Nachricht<br>- alle Peers verbinden sich miteinander als Kette (? nötig?)                                                                                           |
