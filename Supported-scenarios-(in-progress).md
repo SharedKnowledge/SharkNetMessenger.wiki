@@ -4,12 +4,12 @@ This is a list of core and combined scenarios for the automated distributed test
 ## TCP Chain
 
 ### Core Scenarios
-| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result | Environment | //Todo
+| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result | Environment |
 | --------- | ---------- | --------| --------------- | --------------- | ------------- | -------- |
-|CoreA1 | 2 | char / file | - Peer B opens a TCP port <br> - Peer A connects to Peer B on this port <br> - Peer A sends a message | Peer B receives the message | | 
-|CoreA2 | 2 | char / file | - Peer A opens a TCP port <br> - Peer B connects to Peer A on this port <br> - Peer B sends a message | Peer A receives the message | | 
-|CoreB1 | 2 | char / file |- Peer A sends a message <br> - Peer B opens a TCP port <br> - Peer A connects to Peer B through this port <br> | Peer B receives the message | | 
-|CoreB2 | 2 | char / file |- Peer B sends a message <br> - Peer A opens a TCP port <br> - Peer B connects to Peer A through this port <br> | Peer A receives the message | | 
+|CoreA1 | 2 | char / file | - Peer B opens a TCP port <br> - Peer A connects to Peer B on this port <br> - Peer A sends a message | Peer B receives the message | | |
+|CoreA2 | 2 | char / file | - Peer A opens a TCP port <br> - Peer B connects to Peer A on this port <br> - Peer B sends a message | Peer A receives the message | | |
+|CoreB1 | 2 | char / file |- Peer A sends a message <br> - Peer B opens a TCP port <br> - Peer A connects to Peer B through this port <br> | Peer B receives the message | | |
+|CoreB2 | 2 | char / file |- Peer B sends a message <br> - Peer A opens a TCP port <br> - Peer B connects to Peer A through this port <br> | Peer A receives the message | | |
 
 ### Combined Scenarios
 The action sequences of the integrated core scenarios will be referred to by the names of the scenarios.
