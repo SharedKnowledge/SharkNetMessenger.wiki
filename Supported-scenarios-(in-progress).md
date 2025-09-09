@@ -25,9 +25,24 @@ tbc
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result |
 | --------- | ---------- | --------| --------------- | --------------- | ------------- |
-|hubHost|1|-|Peer 0 (Host) starts the hub in a separate process|The hub is ready for use.|-|
-|Hub_CoreA1 | 2 | char/file | -hubHost <br> - Peer A connects to the Hub <br> - Peer B connects to the Hub. | Peer A and Peer B have an encounter through the Hub. | |
+|Hub_Host|1|-|Peer 0 (Host) starts the hub in a separate process|The hub is ready for use.|-|
+|Hub_CoreA| 2 | - | -hubHost <br> - Peer A connects to the Hub <br> - Peer B connects to the Hub. | Peer A and Peer B have an encounter through the Hub.|
+|Hub_CoreB| 2 | - | -hubHost <br> - Peer B connects to the Hub <br> - Peer A connects to the Hub. | Peer A and Peer B have an encounter through the Hub.|
 
+
+### Combined Scenarios
+| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result |
+| --------- | ---------- | --------| --------------- | --------------- | ------------- |
+| Hub_A1    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_CoreA](#Hub#Core_Scenarios), Peer A sends a message | Peer B receives the message.| |
+| Hub_A2    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_CoreB](#Hub#Core_Scenarios), Peer B sends a message | Peer A receives the message.| |
+| Hub_B1    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), Peer A sends a message, [Hub_CoreA](#Hub#Core_Scenarios). | Peer B receives the message. | |
+| Hub_B2    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), Peer B sends a message, [Hub_CoreB](#Hub#Core_Scenarios). | Peer A receives the message. | |
+|Hub_DisA |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_CoreA](#Hub#Core_Scenarios), Peer B disconnects from the hub, Peer A sends a message. | Peer B receives the message. | |
+|Hub_DisB |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_CoreB](#Hub#Core_Scenarios), Peer A disconnects from the hub, Peer B sends a message. | |
+|Hub_DisA_Rev |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_CoreA](#Hub#Core_Scenarios), Peer B disconnects from the hub, Peer B sends a message. | Peer A receives the message. | |
+|Hub_DisB_Rev |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_CoreB](#Hub#Core_Scenarios), Peer A disconnects from the hub, Peer A sends a message. | Peer B receives the message.  |
+
+---
 
 | Test #    | Peer Count | File Size | Ablauf                                                                                                                                                                    | Ergebnis |
 | --------- | ---------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
