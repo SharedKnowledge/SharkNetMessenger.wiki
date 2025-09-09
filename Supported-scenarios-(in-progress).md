@@ -4,7 +4,7 @@ This is a list of core and combined scenarios for the automated distributed test
 ## TCP Chain
 
 ### Core Scenarios
-| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result | Environment | Todo
+| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result | Environment | //Todo
 | --------- | ---------- | --------| --------------- | --------------- | ------------- |
 |CoreA1 | 2 | char / file | - Peer B opens a TCP port <br> - Peer A connects to Peer B on this port <br> - Peer A sends a message | Peer B receives the message | | 
 |CoreA2 | 2 | char / file | - Peer A opens a TCP port <br> - Peer B connects to Peer A on this port <br> - Peer B sends a message | Peer A receives the message | | 
