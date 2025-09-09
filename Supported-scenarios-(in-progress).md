@@ -33,14 +33,14 @@ tbc
 ### Combined Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result |
 | --------- | ---------- | --------| --------------- | --------------- | ------------- |
-| Hub_A1    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_Core1](#Hub#Core_Scenarios), Peer A sends a message | Peer B receives the message.| |
-| Hub_A2    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_Core2](#Hub#Core_Scenarios), Peer B sends a message | Peer A receives the message.| |
-| Hub_B1    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), Peer A sends a message, [Hub_CoreA](#Hub#Core_Scenarios). | Peer B receives the message. | |
-| Hub_B2    |   2        |char/file| [Hub_Host](#Hub#Core_Scenarios), Peer B sends a message, [Hub_CoreB](#Hub#Core_Scenarios). | Peer A receives the message. | |
-|Hub_DisA |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_Core1](#Hub#Core_Scenarios), Peer B disconnects from the hub, Peer A sends a message. | Peer B receives the message. | |
-|Hub_DisB |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_Core2](#Hub#Core_Scenarios), Peer A disconnects from the hub, Peer B sends a message. | Peer A receives the message. | | 
-|Hub_DisA_Rev |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_Core1](#Hub#Core_Scenarios), Peer B disconnects from the hub, Peer B sends a message. | Peer A receives the message. | |
-|Hub_DisB_Rev |     2        |char/file| [Hub_Host](#Hub#Core_Scenarios), [Hub_Core2](#Hub#Core_Scenarios), Peer A disconnects from the hub, Peer A sends a message. | Peer B receives the message.  |
+| Hub_A1    |   2        |char/file| [Hub_Host](#Hub##Core_Scenarios), [Hub_Core1](#Hub#Core_Scenarios), Peer A sends a message | Peer B receives the message.| |
+| Hub_A2    |   2        |char/file| [Hub_Host](#Hub##Core_Scenarios), [Hub_Core2](#Hub#Core_Scenarios), Peer B sends a message | Peer A receives the message.| |
+| Hub_B1    |   2        |char/file| [Hub_Host](#Hub##Core_Scenarios), Peer A sends a message, [Hub_CoreA](#Hub#Core_Scenarios). | Peer B receives the message. | |
+| Hub_B2    |   2        |char/file| [Hub_Host](#Hub##Core_Scenarios), Peer B sends a message, [Hub_CoreB](#Hub#Core_Scenarios). | Peer A receives the message. | |
+|Hub_DisA1 |     2        |char/file| [Hub_Host](#Hub##Core_Scenarios), [Hub_Core1](#Hub#Core_Scenarios), Peer B disconnects from the hub, Peer A sends a message. | Peer B receives the message. | |
+|Hub_DisB |     2        |char/file| [Hub_Host](#Hub##Core_Scenarios), [Hub_Core2](#Hub#Core_Scenarios), Peer A disconnects from the hub, Peer B sends a message. | Peer A receives the message. | | 
+|Hub_DisA2 |     2        |char/file| [Hub_Host](#Hub##Core_Scenarios), [Hub_Core1](#Hub#Core_Scenarios), Peer B disconnects from the hub, Peer B sends a message. | Peer A receives the message. | |
+|Hub_DisB_Rev |     2        |char/file| [Hub_Host](#Hub##Core_Scenarios), [Hub_Core2](#Hub#Core_Scenarios), Peer A disconnects from the hub, Peer A sends a message. | Peer B receives the message.  |
 
 ---
 
