@@ -19,4 +19,4 @@
 | hub_5      | 2          | 200 kB    | - Host startet einen Hub<br>- Peer 1 verbindet sich mit dem Hub<br>- Peer 1 sendet eine Nachricht<br>- Peer 2 verbindet sich mit dem Hub<br>- Peer 1 baut die Verbindung ab<br>- Peer 2 sendet eine Nachricht<br>- Peer 1 verbindet sich wieder mit dem Hub |
 |        |            |           |                                                                                                                                                                                                                                                             |
 
-The corresponding scripts can be found [here](==LINK HERE==).
+The corresponding scripts can be found [here](https://github.com/cemreozen/SharkNetMessenger-Test-Scripts).
