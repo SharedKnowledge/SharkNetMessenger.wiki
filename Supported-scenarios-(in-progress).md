@@ -21,6 +21,50 @@ The action sequences of the integrated core scenarios will be referred to by the
 |CoreB2-Dis | 2 | char / file | [Core_B2](#TCP_Chain#Core_Scenarios), B disconnects from A, [Core_B2](#Core_Scenarios). | A receives the message.|
 tbc
 
+## Additional Combinations
+|           | A <-> B    | B <-> C    |
+| --------- | ---------- | ---------- |
+| **TC001** | CoreA1     | CoreA1     |
+| **TC002** | CoreA1     | CoreA2     |
+| **TC003** | CoreA2     | CoreA1     |
+| **TC004** | CoreA2     | CoreA2     |
+| **TC005** | CoreA1     | CoreB1     |
+| **TC006** | CoreA1     | CoreB2     |
+| **TC007** | CoreA2     | CoreB1     |
+| **TC008** | CoreA2     | CoreB2     |
+| **TC009** | CoreB1     | CoreA1     |
+| **TC010** | CoreB1     | CoreA2     |
+| **TC011** | CoreB2     | CoreA1     |
+| **TC012** | CoreB2     | CoreA2     |
+| **TC013** | CoreB1     | CoreB1     |
+| **TC014** | CoreB1     | CoreB2     |
+| **TC015** | CoreB2     | CoreB1     |
+| **TC016** | CoreB2     | CoreB2     |
+| **TC017** | CoreA1     | CoreA1_Dis |
+| **TC018** | CoreA1     | CoreA2_Dis |
+| **TC019** | CoreA1     | CoreB1_Dis |
+| **TC020** | CoreA1     | CoreB2_Dis |
+| **TC021** | CoreA2     | CoreA1_Dis |
+| **TC022** | CoreA2     | CoreA2_Dis |
+| **TC023** | CoreA2     | CoreB1_Dis |
+| **TC024** | CoreA2     | CoreB2_Dis |
+| **TC025** | CoreA1_Dis | CoreA1     |
+| **TC026** | CoreA1_Dis | CoreA2     |
+| **TC027** | CoreA1_Dis | CoreB1     |
+| **TC028** | CoreA1_Dis | CoreB2     |
+| **TC029** | CoreA2_Dis | CoreA1     |
+| **TC030** | CoreA2_Dis | CoreA2     |
+| **TC031** | CoreA2_Dis | CoreB1     |
+| **TC032** | CoreA2_Dis | CoreB2     |
+| **TC033** | CoreA1_Dis | CoreA1_Dis |
+| **TC034** | CoreA1_Dis | CoreA2_Dis |
+| **TC035** | CoreA1_Dis | CoreB1_Dis |
+| **TC036** | CoreA1_Dis | CoreB2_Dis |
+| **TC037** | CoreA2_Dis | CoreA1_Dis |
+| **TC038** | CoreA2_Dis | CoreA2_Dis |
+| **TC039** | CoreA2_Dis | CoreB1_Dis |
+| **TC040** | CoreA2_Dis | CoreB2_Dis |
+
 ## Hub
 ### Prerequisite
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | Actual Result |
