@@ -22,8 +22,8 @@ The action sequences of the integrated core scenarios will be referred to by the
 tbc
 
 ## Additional Combinations
-|           | A <-> B    | B <-> C    |
-| --------- | ---------- | ---------- |
+|           | A <-> B    | B <-> C    | Result | Environment |
+| --------- | ---------- | ---------- | --- | --- |
 | **TC001** | CoreA1     | CoreA1     |
 | **TC002** | CoreA1     | CoreA2     |
 | **TC003** | CoreA2     | CoreA1     |
