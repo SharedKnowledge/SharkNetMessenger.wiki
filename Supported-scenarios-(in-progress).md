@@ -118,4 +118,4 @@ https://github.com/cemreozen/sharkNetMessengerCoreScenarioGeneratorShellScripts.
 
 The script generator can be found in the SharkNetMessenger repository and can be built by running the ./coreScenarioGenerator.sh
 
-TBC.
+TBC. I'll try to figure out a way to upload all of the SNM logs and error logs.
