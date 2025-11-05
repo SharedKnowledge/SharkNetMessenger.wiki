@@ -15,10 +15,10 @@ This is a list of core and combined scenarios for the automated distributed test
 The action sequences of the integrated core scenarios will be referred to by the names of the scenarios.
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
 | --------- | ---------- | --------| --------------- | --------------- | ------|------ |
-|CoreA1_Dis | 2 | char/file | [Core_A1](#TCP_Chain#Core_Scenarios), A disconnects from B,  [Core_A1](#Core_Scenarios). | B receives the message. | wait 6000 <br> connectTCP localhost 4444 <br> wait 6000 <br> sendMessage TCPChain_CoreA1 sn/characters <br> closeEncounter 1 <br> wait 3000 <br> wait 6000 <br> connectTCP localhost 4444 <br> wait 6000 <br> sendMessage TCPChain_CoreA1 sn/characters <br> wait 5000 <br> lsMessages <br> exit| openTCP 4444 <br> wait 36000 <br> wait 5000 <br> lsMessages <br> exit|
-|CoreA2-Dis | 2 | char/file |  [Core_A2](#TCP_Chain#Core_Scenarios), B disconnects from A,  [Core_A2](#Core_Scenarios). | A receives the message. |
-|CoreB1-Dis | 2 | char / file | [Core_B1](#TCP_Chain#Core_Scenarios), A disconnects from B, [Core_B1](#Core_Scenarios). | B receives the message. |
-|CoreB2-Dis | 2 | char / file | [Core_B2](#TCP_Chain#Core_Scenarios), B disconnects from A, [Core_B2](#Core_Scenarios). | A receives the message.|
+|CoreA1_Dis | 2 | char/file | [Core_A1](#TCP_Chain#Core_Scenarios), <br> A disconnects from B,  [Core_A1](#Core_Scenarios). | B receives the message. | wait 6000 <br> connectTCP localhost 4444 <br> wait 6000 <br> sendMessage TCPChain_CoreA1 sn/characters <br> closeEncounter 1 <br> wait 3000 <br> wait 6000 <br> connectTCP localhost 4444 <br> wait 6000 <br> sendMessage TCPChain_CoreA1 sn/characters <br> wait 5000 <br> lsMessages <br> exit|openTCP 4444 <br> wait 36000 <br> wait 5000 <br> lsMessages <br> exit|
+|CoreA2-Dis | 2 | char/file |  [Core_A2](#TCP_Chain#Core_Scenarios), <br> B disconnects from A,  [Core_A2](#Core_Scenarios). | A receives the message. |
+|CoreB1-Dis | 2 | char / file | [Core_B1](#TCP_Chain#Core_Scenarios), <br> A disconnects from B, [Core_B1](#Core_Scenarios). | B receives the message. |
+|CoreB2-Dis | 2 | char / file | [Core_B2](#TCP_Chain#Core_Scenarios), <br> B disconnects from A, [Core_B2](#Core_Scenarios). | A receives the message.|
 tbc
 
 ## Additional Combinations
