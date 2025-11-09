@@ -87,3 +87,97 @@ The action sequences of the integrated core scenarios will be referred to by the
 |Hub_DisB1 |     2        |char| [Hub_Host](#Hub#Core-Scenarios), [Hub_Core2](#Hub#Core-Scenarios), Peer A disconnects from the hub, Peer B sends a message. | Peer A receives the message. | wait 500<br>wait 2000<br>connectHub localhost 6907<br>wait 2000<br>wait 1000<br>lsEncounter<br>wait 500<br>disconnectHub 1<br>wait 12000<br>wait 6000<br>lsMessages<br>exit|wait 2000<br>connectHub localhost 6907<br>wait 2000<br>wait 1000<br>lsEncounter<br>wait 6000<br>sendMessage HUBCoreB1_Dis_ sn/characters<br>wait 6000<br>lsMessages<br>exit|
 |Hub_DisA2 |     2        |char| [Hub_Host](#Hub#Core-Scenarios), [Hub_Core1](#Hub#Core-Scenarios), Peer B disconnects from the hub, Peer B sends a message. | Peer A receives the message. |wait 2000<br>connectHub localhost 6907<br>wait 2000<br>wait 1000<br>lsEncounter<br>wait 6000<br>wait 5000<br>lsMessages<br>exit | wait 500<br>wait 2000<br>connectHub localhost 6907<br>wait 2000<br>wait 1000<br>lsEncounter<br>wait 500<br>disconnectHub 1<br>wait 12000<br>sendMessage HUBCoreA2_Dis_ sn/characters<br>wait 5000<br>lsMessages<br>exit|
 |Hub_DisB2 |     2        |char| [Hub_Host](#Hub#Core-Scenarios), [Hub_Core2](#Hub#Core-Scenarios), Peer A disconnects from the hub, Peer A sends a message. | Peer B receives the message.  |wait 2000<br>connectHub FILLER_IP 6907<br>wait 2000<br>wait 1000<br>lsEncounter<br>wait 6000<br>disconnectHub 1<br>wait 3000<br>sendMessage HUBCoreB2_Dis sn/characters<br>wait 5000<br>lsMessages<br>exit|wait 500<br>wait 2000<br>connectHub FILLER_IP 6907<br>wait 2000<br>wait 1000<br>lsEncounter<br>wait 500<br>disconnectHub 1<br>wait 12000<br>wait 5000<br>lsMessages<br>exit|
+
+# Test Runs
+## 9.11.2025
+HubCore1
+DEBUG: folderName=HubCore1 name_lc=hubcore1 containsDis=no allowEncounter=yes countA=0 countB=0
+PeerA: pass: Open encounter established.
+HubCore1
+PeerB: pass: Open encounter established.
+HubCore2
+DEBUG: folderName=HubCore2 name_lc=hubcore2 containsDis=no allowEncounter=yes countA=0 countB=0
+PeerA: pass: Open encounter established.
+HubCore2
+PeerB: pass: Open encounter established.
+HubCoreA1
+DEBUG: folderName=HubCoreA1 name_lc=hubcorea1 containsDis=no allowEncounter=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+HubCoreA1
+PeerB: pass: Message sent/received successfully.
+HubCoreA1_Dis
+DEBUG: folderName=HubCoreA1_Dis name_lc=hubcorea1_dis containsDis=yes allowEncounter=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+HubCoreA1_Dis
+PeerB: pass: Message sent/received successfully.
+HubCoreA2
+DEBUG: folderName=HubCoreA2 name_lc=hubcorea2 containsDis=no allowEncounter=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+HubCoreA2
+PeerB: pass: Message sent/received successfully.
+HubCoreA2_Dis
+DEBUG: folderName=HubCoreA2_Dis name_lc=hubcorea2_dis containsDis=yes allowEncounter=no countA=0 countB=1
+PeerA: fail
+HubCoreA2_Dis
+PeerB: pass: Message sent/received successfully.
+HubCoreB1
+DEBUG: folderName=HubCoreB1 name_lc=hubcoreb1 containsDis=no allowEncounter=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+HubCoreB1
+PeerB: pass: Message sent/received successfully.
+HubCoreB1_Dis
+DEBUG: folderName=HubCoreB1_Dis name_lc=hubcoreb1_dis containsDis=yes allowEncounter=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+HubCoreB1_Dis
+PeerB: pass: Message sent/received successfully.
+HubCoreB2
+DEBUG: folderName=HubCoreB2 name_lc=hubcoreb2 containsDis=no allowEncounter=no countA=1 countB=0
+PeerA: pass: Message sent/received successfully.
+HubCoreB2
+PeerB: fail
+HubCoreB2_Dis
+DEBUG: folderName=HubCoreB2_Dis name_lc=hubcoreb2_dis containsDis=yes allowEncounter=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+HubCoreB2_Dis
+PeerB: pass: Message sent/received successfully.
+CoreA1
+DEBUG: folderName=CoreA1 name_lc=corea1 containsDis=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+CoreA1
+PeerB: pass: Message sent/received successfully.
+CoreA1_Dis
+DEBUG: folderName=CoreA1_Dis name_lc=corea1_dis containsDis=yes countA=0 countB=0
+PeerA: fail: One or both messages failed.
+CoreA1_Dis
+PeerB: fail: One or both messages failed.
+CoreA2
+DEBUG: folderName=CoreA2 name_lc=corea2 containsDis=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+CoreA2
+PeerB: pass: Message sent/received successfully.
+CoreA2_Dis
+DEBUG: folderName=CoreA2_Dis name_lc=corea2_dis containsDis=yes countA=0 countB=0
+PeerA: fail: One or both messages failed.
+CoreA2_Dis
+PeerB: fail: One or both messages failed.
+CoreB1
+DEBUG: folderName=CoreB1 name_lc=coreb1 containsDis=no countA=1 countB=0
+PeerA: pass: Message sent/received successfully.
+CoreB1
+PeerB: fail
+CoreB1_Dis
+DEBUG: folderName=CoreB1_Dis name_lc=coreb1_dis containsDis=yes countA=0 countB=0
+PeerA: fail: One or both messages failed.
+CoreB1_Dis
+PeerB: fail: One or both messages failed.
+CoreB2
+DEBUG: folderName=CoreB2 name_lc=coreb2 containsDis=no countA=1 countB=1
+PeerA: pass: Message sent/received successfully.
+CoreB2
+PeerB: pass: Message sent/received successfully.
+CoreB2_Dis
+DEBUG: folderName=CoreB2_Dis name_lc=coreb2_dis containsDis=yes countA=0 countB=0
+PeerA: fail: One or both messages failed.
+CoreB2_Dis
+PeerB: fail: One or both messages failed.
+Test files [here](LINK!!!)
