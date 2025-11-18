@@ -13,7 +13,7 @@ This is a list of core and combined scenarios for the automated distributed test
 ### Combined Scenarios
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
 | --------- | ---------- | --------| --------------- | --------------- | ------|
-|CoreA1_Dis | 2 | char | [Core_A1](#TCP_Chain#Core_Scenarios); A disconnects from B;  [Core_A1](#Core_Scenarios). | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1_Dis/v1/)|
+|CoreA1_Dis | 2 | char | [Core_A1](#TCP_Chain#Core_Scenarios); A disconnects from B;  [Core_A1](#Core_Scenarios). | B received 2 messages | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1_Dis/v1/)|
 
 
 The action sequences of the integrated core scenarios will be referred to by the names of the scenarios.
