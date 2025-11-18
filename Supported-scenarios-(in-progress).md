@@ -4,11 +4,12 @@ This is a list of core and combined scenarios for the automated distributed test
 ## TCP Chain
 
 ### Core Scenarios
-| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Scripts | Script B |
+| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Scripts | Scripts B |
 | --------- | ---------- | --------| --------------- | --------------- | ------------- | ---- |
-|CoreA1 | 2 | char | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | | |CoreA2 | 2 | char | - Peer A opens a TCP port <br> - Peer B connects to Peer A on this port <br> - Peer B sends a message | Peer A receives the message | openTCP 4444 <br> wait 36000 <br> wait 5000 <br> lsMessages <br> exit| wait 6000 <br> connectTCP FILLER_IP 4444 <br> wait 6000 <br> sendMessage TCPChain_CoreA2 sn/characters <br> wait 5000 <br> lsMessages <br> exit|
-|CoreB1 | 2 | char |- Peer A sends a message <br> - Peer B opens a TCP port <br> - Peer A connects to Peer B through this port <br> | Peer B receives the message |wait 2000 <br> sendMessage TCPChain_CoreB1 sn/characters <br> wait 6000 <br> connectTCP FILLER_IP 4444 <br> lsMessages <br> exit | openTCP 4444 <br> wait 36000 <br> lsMessages <br> exit |
-|CoreB2 | 2 | char |- Peer B sends a message <br> - Peer A opens a TCP port <br> - Peer B connects to Peer A through this port <br> | Peer A receives the message | openTCP 4444 <br> wait 36000 <br> wait 5000 <br> lsMessages <br> exit| wait 2000 <br> sendMessage TCPChain_CoreB2 sn/characters <br> wait 6000 <br> connectTCP FILLER_IP 4444 <br> wait 5000 <br> lsMessages <br> exit |
+|CoreA1 | 2 | char | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | | 
+|CoreA2 | 2 | char | A opens port; B connects to A; B sends message | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA2/v1/)| |
+|CoreB1 | 2 | char | A sends message; B opens port; A connects B | B received message |[v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/v1/) | |
+|CoreB2 | 2 | char |B sends message; A opens port; B connects to A | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/v1/)| |
 
 ### Combined Scenarios
 The action sequences of the integrated core scenarios will be referred to by the names of the scenarios.
