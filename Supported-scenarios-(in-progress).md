@@ -2,14 +2,13 @@
 This is a list of core and combined scenarios for the automated distributed testing of SharkNetMessenger. 
 
 ## TCP Chain
-
 ### Core Scenarios
-| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Scripts | Scripts B |
-| --------- | ---------- | --------| --------------- | --------------- | ------------- | ---- |
-|CoreA1 | 2 | char | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | | 
-|CoreA2 | 2 | char | A opens port; B connects to A; B sends message | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA2/v1/)| |
-|CoreB1 | 2 | char | A sends message; B opens port; A connects B | B received message |[v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/v1/) | |
-|CoreB2 | 2 | char |B sends message; A opens port; B connects to A | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/v1/)| |
+| Scenario #| #Peers | Message | Action Sequence | Expected Result | Scripts | 
+| --------- | ---------- | --------| --------------- | --------------- | ------------- | 
+|CoreA1 | 2 | char | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | 
+|CoreA2 | 2 | char | A opens port; B connects to A; B sends message | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA2/v1/)|
+|CoreB1 | 2 | char | A sends message; B opens port; A connects B | B received message |[v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/v1/) |
+|CoreB2 | 2 | char |B sends message; A opens port; B connects to A | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/v1/)|
 
 ### Combined Scenarios
 The action sequences of the integrated core scenarios will be referred to by the names of the scenarios.
