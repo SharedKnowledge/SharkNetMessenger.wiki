@@ -1,6 +1,11 @@
 # Introduction
 This is a list of core and combined scenarios for the automated distributed testing of SharkNetMessenger. 
 
+To run a test...
+* create an empty directory
+* copy test script(s) into directory
+* launch messenger cli like this: ```cat peerA.txt | java -jar SharkNetMessengerCLI.jar Alice```
+
 ## TCP Chain
 ### Core Scenarios
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts | 
