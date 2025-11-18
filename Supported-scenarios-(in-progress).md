@@ -5,6 +5,7 @@ To run a test...
 * create an empty directory
 * copy test script(s) into directory
 * launch messenger cli like this: ```cat peerA.txt | java -jar SharkNetMessengerCLI.jar Alice```
+* make sure your peers start (more or less) synchronously - adjust wait periods if necessary
 
 ## TCP Chain
 ### Core Scenarios
