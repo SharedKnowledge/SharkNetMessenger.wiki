@@ -3,7 +3,7 @@ This is a list of core and combined scenarios for the automated distributed test
 
 ## TCP Chain
 ### Core Scenarios
-| Scenario #| #Peers | Message | Action Sequence | Expected Result | Scripts | 
+| Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts | 
 | --------- | ---------- | --------| --------------- | --------------- | ------------- | 
 |CoreA1 | 2 | char | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | 
 |CoreA2 | 2 | char | A opens port; B connects to A; B sends message | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA2/v1/)|
