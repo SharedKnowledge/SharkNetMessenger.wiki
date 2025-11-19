@@ -9,14 +9,14 @@ It's getting worse. Take test A1. Peer A sends a message during an encounter wit
 Any helping hand is welcome.
 
 ## Test structure
-First of all, take your time. Tests are meant to find bugs in a software. Finding bugs in tests tends to be more difficult. The biggest problem are produced when the test environment is not set up accordingly. Empty folders are usually required to run a test. This software has a memory and that is stored in files.
+First of all, take your time. Tests are meant to find bugs in a software. Finding bugs in tests tends to be more difficult. The most annoying problems are produced when the test environment is not set up accordingly. Empty folders are usually required to run a test. This software has a memory and that is stored in files.
 
 Take your time :)
 
 Here is the general test structure:
 Test scripts are part of this git repository. [The script folder](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testScripts) comprises all test scrips. Note: Test are software and have version. [Version 1 of a basic test A1 folder](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testScripts/TCPCoreA1/v1) contains just two scripes - each for peer A and B. This page offers a complete list of all test scripts available.
 
-Test results are also poart of this repository.
+Test results are also part of this repository.
 Folder [testRuns](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRuns) contains test results from successful tests. [testRunsFailed](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRunsFailed) is meant to store logs from failed tests. There should be a folder for each test scenario/version. Subfolders are the storage for logs produced by a tests.
 The failed test folder is the source for our debugging session.
 
