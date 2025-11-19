@@ -1,7 +1,18 @@
 # Introduction
+Thanks for supporting this project by running tests. Please, take your time and run each test carefully. Thank you very much.
+
+Test scripts and test results are part of this git repository. [The script folder](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testScripts) comprises all test scrips. Note: Test are software and have version. [Version 1 of a basic test A1 folder](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testScripts/TCPCoreA1/v1) contains just two scripes - each for peer A and B. This page offers a complete list of all test scripts available.
+
+Folder [testRuns](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRuns) contains test results from successful tests. [testRunsFailed](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRunsFailed) is meant to store logs from failed tests.
+
+We are extremely grateful for each test you can provide since we deal with a variant of a combinatoric explosion. Take our basic tests. There are just peer A and B. One sends a message. This message is expected to be received by the other peer after an ASAP encounter. Easy. ASAP already implies variants: a message can be sent before and during an encounter. We have two variants. A or B sends a message. Isn't that the same? Think so but better safe than sorry. We have four variants in this case.
+
+Just take test A1. It's getting worse. Both peers can run on a single computer like e.g. Windows, Ubuntu or Mac. Makes 12 variants. Peers can run on different machines in a LAN. 
+
+Peer A can run on Ubuntu, peer B on Mac.
+
 This is a list of core and combined scenarios for the automated distributed testing of SharkNetMessenger. 
 
-Thanks for supporting this project by running tests. Please, take your time and run each test carefully. 
 
 To run a test...
 * pick es test scenario in the test&plan (see tables below)
