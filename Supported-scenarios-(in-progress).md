@@ -10,13 +10,14 @@ To run a test...
 * document error like this: TODO
 
 ## TCP Chain - Building Blocks
+Two peers exchange a single message in variants.
 
-| Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts | 
-| --------- | ---------- | --------| --------------- | --------------- | ------------- | 
-|CoreA1 | 2 | char | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | 
-|CoreA2 | 2 | char | A opens port; B connects to A; B sends message | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA2/v1/)|
-|CoreB1 | 2 | char | A sends message; B opens port; A connects B | B received message |[v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/v1/) |
-|CoreB2 | 2 | char |B sends message; A opens port; B connects to A | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/v1/)|
+| Scenario | #bytes | Action Sequence | Expected Result | Scripts | Tests |
+| -------- | -------| --------------- | --------------- | ------- | -----
+|CoreA1 | <100 | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | [test plan](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/TestsOverview.ods) |
+|CoreA2 | <100 | A opens port; B connects to A; B sends message | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA2/v1/) | [test plan](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA2/TestsOverview.ods) |
+|CoreB1 | <100 | A sends message; B opens port; A connects B | B received message |[v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/v1/) | [test plan](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/TestsOverview.ods) |
+|CoreB2 | <100 |B sends message; A opens port; B connects to A | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/v1/)| [test plan](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/TestsOverview.ods) |
 
 ### TCP Chain - Combined Scenarios
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
