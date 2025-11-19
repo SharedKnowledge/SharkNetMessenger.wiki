@@ -17,25 +17,29 @@ Here is the general test structure:
 Test scripts are part of this git repository. [The script folder](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testScripts) comprises all test scrips. Note: Test are software and have version. [Version 1 of a basic test A1 folder](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testScripts/TCPCoreA1/v1) contains just two scripes - each for peer A and B. This page offers a complete list of all test scripts available.
 
 Test results are also poart of this repository.
-Folder [testRuns](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRuns) contains test results from successful tests. [testRunsFailed](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRunsFailed) is meant to store logs from failed tests.
+Folder [testRuns](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRuns) contains test results from successful tests. [testRunsFailed](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRunsFailed) is meant to store logs from failed tests. There should be a folder for each test scenario/version. Subfolders are the storage for logs produced by a tests.
+The failed test folder is the source for our debugging session.
 
+## How to run a test.
+You better have got writing privileges in the test-folder.
 
-
-
-
-This is a list of core and combined scenarios for the automated distributed testing of SharkNetMessenger. 
-
-
-To run a test...
+Preparation:
 * pick es test scenario in the test&plan (see tables below)
 * create an empty directory
 * make sure you have test the [most recent release](https://github.com/SharedKnowledge/SharkNetMessenger/releases/) in your directory
-* copy test script(s) into directory - referenced in tables below
-* launch messenger cli like this: ```cat peerA.txt | java -jar SharkNetMessengerCLI.jar Alice```
-* make sure your peers start (more or less) synchronously - adjust wait periods if necessary
-* document your result by adding a line in the test&plan document - commit&upload this file
-* Add a new folder in the testfailed- or testrun-folder (TODO add a link)
+* copy [test script(s)]((https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testScripts)) into your empty directory - tables below provide a more specific reference to the required scripts
+
+Execution:
+* launch each peer, namely the messenger cli like this: ```cat peerA.txt | java -jar SharkNetMessengerCLI.jar Alice```. 
+* There are at least two peers involved: make sure your peers start (more or less) synchronously - adjust wait periods if necessary
+
+Checking results
+* document your result by adding a line in the test&plan document; commit & push this file
+* Add a new folder in the [testRunsFailed-](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRunsFailed) or [testRuns](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/alpha_testing/testRuns)
 * upload logs
+* commit & push
+
+Thank your very much
 
 ## TCP Chain - Building Blocks
 Two peers exchange a single message in variants.
