@@ -6,12 +6,13 @@ Thanks for supporting this project by running tests. Please, take your time and 
 To run a test...
 * pick es test scenario in the test&plan (see tables below)
 * create an empty directory
+* make sure you have test the [most recent release](https://github.com/SharedKnowledge/SharkNetMessenger/releases/) in your directory
 * copy test script(s) into directory - referenced in tables below
-* make sure
 * launch messenger cli like this: ```cat peerA.txt | java -jar SharkNetMessengerCLI.jar Alice```
 * make sure your peers start (more or less) synchronously - adjust wait periods if necessary
-* check results
-* document error like this: TODO
+* document your result by adding a line in the test&plan document - commit&upload this file
+* Add a new folder in the testfailed- or testrun-folder (TODO add a link)
+* upload logs
 
 ## TCP Chain - Building Blocks
 Two peers exchange a single message in variants.
