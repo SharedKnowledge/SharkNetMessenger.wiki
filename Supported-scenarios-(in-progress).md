@@ -9,8 +9,8 @@ To run a test...
 * check results
 * document error like this: TODO
 
-## TCP Chain
-### Core Scenarios
+## TCP Chain - Building Blocks
+
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts | 
 | --------- | ---------- | --------| --------------- | --------------- | ------------- | 
 |CoreA1 | 2 | char | B opens port; A connects to B; A sends message | B received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1/v1/) | 
@@ -18,14 +18,7 @@ To run a test...
 |CoreB1 | 2 | char | A sends message; B opens port; A connects B | B received message |[v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/v1/) |
 |CoreB2 | 2 | char |B sends message; A opens port; B connects to A | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/v1/)|
 
-| Scenario | Windows | Ubuntu | Mac | Distributed | #tests | Result | 
-| -------- | ------- | ------ | --- | ----------- | ------ | ------ |
-| CoreA1 | A, B | | | no: same machine | 0 | |
-
-
-
-
-### Combined Scenarios
+### TCP Chain - Combined Scenarios
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
 | --------- | ---------- | --------| --------------- | --------------- | ------|
 |CoreA1_Dis | 2 | char | [Core_A1](#TCP_Chain#Core_Scenarios); A disconnects from B;  [Core_A1](#Core_Scenarios). | B received 2 messages | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1_Dis/v1/)|
