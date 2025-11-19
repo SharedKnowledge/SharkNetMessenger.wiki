@@ -18,6 +18,13 @@ To run a test...
 |CoreB1 | 2 | char | A sends message; B opens port; A connects B | B received message |[v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB1/v1/) |
 |CoreB2 | 2 | char |B sends message; A opens port; B connects to A | A received message | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreB2/v1/)|
 
+| Scenario | Windows | Ubuntu | Mac | Distributed | #tests | Result | 
+| -------- | ------- | ------ | --- | ----------- | ------ | ------ |
+| CoreA1 | A, B | | | no: same machine | 0 | |
+
+
+
+
 ### Combined Scenarios
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
 | --------- | ---------- | --------| --------------- | --------------- | ------|
