@@ -23,7 +23,7 @@
 
 # Distributed Tests
 * [Field Tests - Intro](./Field-tests-‐-Introduction)
-    * [TCP - basic tests](./TCP-based-tests)
+    * [Basic Encounter Tests](./Basic-encounter-tests)
 * [Test Tool](./test_tool)
 * [Script Generator for Distributed Testing](./Script-Generator-for-Distributed-Testing:-The-ASAP-Engine-Test-Suite)
     * [Supported scenarios (in progress)](./Supported-scenarios-(in-progress))
