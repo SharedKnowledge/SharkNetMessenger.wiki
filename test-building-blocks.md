@@ -26,3 +26,5 @@ We need a well defined set of test sequences. That test set defines what to expe
 * messageDescription -> [!]message .. message is meant to received without leading '!'. It must not be received otherwise.
 
 A test script generator must be aware of synchronisation issues, e.g. tests on received message must wait until the actual message was sent and had enough time to reach receiver. Rule of thumb: Every connect is lead and trailed by a ```wait```. Every send leads to an additional wait on receiver side.
+
+We even introduce shortcuts for specific scenarios. [Basic scenarios](./Basic-encounter-tests) are the first example of it. CS (connect & send) stands for Cab;Sa:1_1;Eb:1_1.
