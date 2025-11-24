@@ -53,6 +53,8 @@ Start hub and connect to hub. The actual tests are already described in our ([ba
 | --------- | ------ | ----------------| -------- |
 |HT|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
 |HF|Hub is started |Hub running| ```startHub 6907 false; wait 60000; stopHub 6907; exit```|
+|H1CaT| Peer A connects hub 1 | A is connected to hub | ```connectHub <ip-address> <port> true```|
+|H1CaF| Peer A connects hub 1 | A is connected to hub | ```connectHub <ip-address> <port> false```|
 
 # Scenarios
 [TODO].
