@@ -1,4 +1,5 @@
 [Hub test structure](#hub-test-structure)
+[Scenarios](#Scenarios)
 
 # A few words on hub and SNM default behaviour
 A hub is an infrastructure element. It accepts TCP connections. A hub is part of each SharkNetMessenger distribution.
@@ -35,6 +36,7 @@ There is one recognisable effect, though: Peer can disconnect from a hub (```dis
 # Hub test structure
 Each hub test comprises at least three threads/processes: Hub and at least two peers. A hub can run with default behaviour and establish new connection. The other options must be tested as well.
 
+# Scenarios
 ### Prerequisite
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | Commands |
 | --------- | ---------- | --------| --------------- | --------------- | ------------- |
