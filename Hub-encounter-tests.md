@@ -1,4 +1,34 @@
-# Hub
+# A few words on hub and SNM default behaviour
+A hub is an infrastructure element. It accepts TCP connections. A hub is part of each SharkNetMessenger distribution.
+
+Simplest way to start a hub is this CLI command: ```startHub```.
+A hub is running in its own thread, listening on port 6907.
+
+Simplest way to connect a peer to a hub is using this CLI command: ```connnectHub```. A more specific version - with the same result - would be ```connectHub localhost 6907```
+
+Peer and hub run the hub protocol. Even developers will hardly get directly in contact with this protocol. A peer provides its ID. The hub will provide a list of peers currently connected.
+
+SNM follows a hard-coded behaviour: That list of peers of provided to the encounter manager. It will in turn ask the hub to establish a connection to each peer to which no other connection exists.
+
+CLI command ```lsConnectedHubs``` provides a list of connected hubs including connected peers. ```lsEncounters``` provides a list of encounter(s) (running and in the past). SNM remembers each hub and will try to reconnect during re-start.
+
+SNM also asks frequently for a fresh list of peers connected to each hub. Encounter manager will decide whether to establish a new ASAP session or not. If so, a ASAP session starts. Data run from a peer to the hub and will be forwarded to the other peer. Yes, a hub is a perfect place for eavesdropping and worse. Our implementation does not do such a thing - check the code.
+
+Here is a very relevant detail: What TCP connection is used to run this hub mediated ASAP encounter?
+
+## new connection or not
+Each peers has already got a TCP with a hub. It is used to run the hub protocol. What happens when a peer wants to run a hub mediated ASAP session, though? More specifically: What TCP connection is used?
+
+There are two options:
+
+* A new connection between hub and peer will be established
+* Hub protocol is suspended. The existing TCP connection is used.
+
+Users will hardly recognise the difference. In Internet scenarios, a new connection is the best choice. We introduced the second option the support especially LoRaWan based applications. Details are not relevant here. That option exists for good reason and it must be tested.
+
+Establishing a new connection is default behaviour. It can be changed on both sides, hub and SNM. On the CLI, explicitly set the new connection parameter to false, like e.g. ```connectHub localhost 6907 false```
+
+There is one recognisable effect, though: Peer can disconnect from a hub (```disconnectHub```). An ASAP encounter won't be terminated if a new connection was established. An ASAP encounter will be terminated if the existing TCP connection was used.
 
 
 ### Prerequisite
