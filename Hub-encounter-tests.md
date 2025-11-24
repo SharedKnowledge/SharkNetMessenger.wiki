@@ -50,8 +50,8 @@ Start hub and connect to hub. The actual tests are already described in our ([ba
 # Hub test building blocks
 | Scenario #| Action | Expected Result | Commands |
 | --------- | ------ | ----------------| -------- |
-|HubNewC|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
-|HubReuseC|Hub is started |Hub running| ```startHub 6907 false; wait 60000; stopHub 6907; exit```|
+|HubCTrue|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
+|HubCFalse|Hub is started |Hub running| ```startHub 6907 false; wait 60000; stopHub 6907; exit```|
 
 
 ### Core Scenarios
