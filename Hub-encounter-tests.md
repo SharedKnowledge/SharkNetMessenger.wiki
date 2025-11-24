@@ -1,3 +1,5 @@
+[Hub test structure](#hub-test-structure)
+
 # A few words on hub and SNM default behaviour
 A hub is an infrastructure element. It accepts TCP connections. A hub is part of each SharkNetMessenger distribution.
 
