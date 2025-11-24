@@ -27,4 +27,9 @@ We need a well defined set of test sequences. That test set defines what to expe
 
 A test script generator must be aware of synchronisation issues, e.g. tests on received message must wait until the actual message was sent and had enough time to reach receiver. Rule of thumb: Every connect is lead and trailed by a ```wait```. Every send leads to an additional wait on receiver side.
 
-We even introduce shortcuts for specific scenarios. [Basic scenarios](./Basic-encounter-tests) are the first example of it. CS (connect & send) stands for Cab;Sa:1_1;Eb:1_1.
+## context
+That language helps to describe scenarios. A test word has the tendency to become unreadable when they get longer. We will label certain scenarios with shorter names. 
+
+We will introduce a [basic scenarios](./Basic-encounter-tests): CS (connect & send) that stands for Cab;Sa:1_1;Eb:1_1.
+
+We can explicitly label the scenario name context to avoid ambiguities, like Basic:CS.
