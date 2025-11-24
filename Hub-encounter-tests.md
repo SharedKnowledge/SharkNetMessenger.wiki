@@ -50,9 +50,13 @@ Start hub and connect to hub. The actual tests are already described in our ([ba
 # Hub test building blocks
 | Scenario #| Action | Expected Result | Commands |
 | --------- | ------ | ----------------| -------- |
-|HubCTrue|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
-|HubCFalse|Hub is started |Hub running| ```startHub 6907 false; wait 60000; stopHub 6907; exit```|
+|HT|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
+|HF|Hub is started |Hub running| ```startHub 6907 false; wait 60000; stopHub 6907; exit```|
 
+# Scenarios
+[TODO].
+
+Like: Hub:HT;Basic:CS; shorthand for HT;Cab;Sa:1_1;Eb:1_1
 
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
