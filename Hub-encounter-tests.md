@@ -1,5 +1,7 @@
 * [Hub test structure](#hub-test-structure)
 * [Scenarios](#Scenarios)
+* [Hub test building blocks](#Hub-test-building-blocks)
+
 
 # A few words on hub and SNM default behaviour
 A hub is an infrastructure element. It accepts TCP connections. A hub is part of each SharkNetMessenger distribution.
@@ -45,10 +47,13 @@ General test structure is straight forward:
 We have two additional test building blocks here:
 Start hub and connect to hub. The actual tests are already described in our ([basic](./Basic-encounter-tests) and [complex](./Complex-encounter-tests)) encounter tests.
 
-### Prerequisite
-| Scenario #| Peer Count | Message | Action Sequence | Expected Result | Commands |
-| --------- | ---------- | --------| --------------- | --------------- | ------------- |
-|Hub_Host|1|-|Peer 0 (Host) starts the hub in a separate process|The hub is ready for connections.| startHub 6907 <br> wait 60000  <br> stopHub 6907 <br> exit|
+# Hub test building blocks
+| Scenario #| Action | Expected Result | Commands |
+| --------- | ------ | ----------------| -------- |
+|HubNewC|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
+|HubReuseC|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
+
+
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
 | --------- | ---------- | --------| --------------- | --------------- | ------|------ |
