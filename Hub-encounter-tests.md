@@ -59,13 +59,13 @@ Start hub and connect to hub. The actual tests are already described in our ([ba
 ## connect to hub
 | Scenario #| Action | Expected Result | Commands |
 | --------- | ------ | ----------------| -------- |
-|HCa1T| Peer A connects hub 1 | A is connected to hub 1 | ```connectHub <ip-address> <port> true```|
-|HCa1F| Peer A connects hub 1 | A is connected to hub 1 | ```connectHub <ip-address> <port> false```|
+|HCTa| Peer A connects hub | A is connected to hub | ```connectHub <ip-address> <port> true```|
+|HCFa| Peer A connects hub | A is connected to hub | ```connectHub <ip-address> <port> false```|
 
 # Scenarios
 [TODO].
 
-Like: Hub:HT;Hub:HCa1T;Hub:HCb1T;Sa;Eb:1
+Like: Hub:HT;Hub:HCTa;Hub:HCTb;Sa;Eb:1
 
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
