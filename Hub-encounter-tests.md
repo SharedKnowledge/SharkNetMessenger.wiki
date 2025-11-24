@@ -30,6 +30,8 @@ Establishing a new connection is default behaviour. It can be changed on both si
 
 There is one recognisable effect, though: Peer can disconnect from a hub (```disconnectHub```). An ASAP encounter won't be terminated if a new connection was established. An ASAP encounter will be terminated if the existing TCP connection was used.
 
+# Hub test structure
+Each hub test comprises at least three threads/processes: Hub and at least two peers. A hub can run with default behaviour and establish new connection. The other options must be tested as well.
 
 ### Prerequisite
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | Commands |
