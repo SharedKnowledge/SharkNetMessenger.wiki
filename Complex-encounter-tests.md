@@ -1,3 +1,8 @@
+# A few words
+Basic encounter tests establish a connection once. We need to test more more complex situations in which connections are established, disconnected, re-eastablished. We need to test more complex structures. In essence, we provide more complex test blocks based on the basic building. Hopefully they can help to build even more complex field tests.
+
+# Scenarios
+
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
 | --------- | ---------- | --------| --------------- | --------------- | ------|
 |CoreA1_Dis | 2 | char | [Core_A1](#TCP_Chain#Core_Scenarios); A disconnects from B;  [Core_A1](#Core_Scenarios). | B received 2 messages | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1_Dis/v1/)|
