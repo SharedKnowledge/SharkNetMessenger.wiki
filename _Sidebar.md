@@ -22,7 +22,7 @@
 * TODO
 
 # Distributed Tests
-* Tests - Intro
+* Field Tests - Intro
     * [TCP - basic tests](./TCP-based-tests)
 * [Test Tool](./test_tool)
 * [Script Generator for Distributed Testing](./Script-Generator-for-Distributed-Testing:-The-ASAP-Engine-Test-Suite)
