@@ -22,7 +22,7 @@
 * TODO
 
 # Field Tests
-* [Intro](./Field-tests-‐-Introduction)
+* [Intro - we need your help](./Field-tests-‐-Introduction)
 * [Basic Encounter Tests](./Basic-encounter-tests)
 * [Complex Encounter Tests](./Complex-encounter-tests)
 * [Hub Mediated Encounter Tests](./Hub-encounter-tests)
