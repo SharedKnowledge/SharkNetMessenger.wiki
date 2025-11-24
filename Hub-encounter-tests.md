@@ -49,17 +49,23 @@ We have two additional test building blocks here:
 Start hub and connect to hub. The actual tests are already described in our ([basic](./Basic-encounter-tests) and [complex](./Complex-encounter-tests)) encounter tests.
 
 # Hub test building blocks
+
+## start a hub
 | Scenario #| Action | Expected Result | Commands |
 | --------- | ------ | ----------------| -------- |
-|HT|Hub is started |Hub running| ```startHub 6907; wait 60000; stopHub 6907; exit```|
+|HT|Hub is started |Hub running| ```startHub 6907 true; wait 60000; stopHub 6907; exit```|
 |HF|Hub is started |Hub running| ```startHub 6907 false; wait 60000; stopHub 6907; exit```|
-|H1CaT| Peer A connects hub 1 | A is connected to hub | ```connectHub <ip-address> <port> true```|
-|H1CaF| Peer A connects hub 1 | A is connected to hub | ```connectHub <ip-address> <port> false```|
+
+## connect to hub
+| Scenario #| Action | Expected Result | Commands |
+| --------- | ------ | ----------------| -------- |
+|HCa1T| Peer A connects hub 1 | A is connected to hub 1 | ```connectHub <ip-address> <port> true```|
+|HCa1F| Peer A connects hub 1 | A is connected to hub 1 | ```connectHub <ip-address> <port> false```|
 
 # Scenarios
 [TODO].
 
-Like: Hub:HT;Basic:CS; shorthand for HT;Cab;Sa:1_1;Eb:1_1
+Like: Hub:HT;Hub:HCa1T;Hub:HCb1T;Sa;Eb:1
 
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
