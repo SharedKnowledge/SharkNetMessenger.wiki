@@ -4,7 +4,11 @@ Messages can be short, longer or even huge - we have to define what that really 
 
 We need to test if any reasonable variant of connecting, sending, disconnnecting works.
 
-We can even name it like this: CSD or more specific Cab_Sa1_Da_Eb1 which is to be read as: a connects to b, a sends message 1, a disconnects, we expect B to receive message 1.
+We can even name it like this: CSD or more specific Cab;Sa:1;Da;Eb:1 which is to be read as: a connects to b, a sends message 1, a disconnects, we expect B to receive message 1.
+
+Or even more complex:
+Cab;Sa:1;Da;Sa2;Eb:1,!2
+Same scenario but a sends another message 2 that is not expected to be received by b. That scenario language is used as input for our test generator but also as shorthand for insiders.
 
 We need building blocks to test
 * Connection establishment (direct, hub mediated)
