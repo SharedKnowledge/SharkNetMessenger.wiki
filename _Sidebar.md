@@ -23,7 +23,7 @@
 
 # Field Tests
 * [Intro - we need your help](./Field-tests-‐-Introduction)
-* Test Scenarios
+* [Test Building Blocks](./test-building-blocks)
     * [Basic Encounter Tests](./Basic-encounter-tests)
     * [Complex Encounter Tests](./Complex-encounter-tests)
     * [Hub Mediated Encounter Tests](./Hub-encounter-tests)
