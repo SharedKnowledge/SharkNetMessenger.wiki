@@ -2,6 +2,7 @@
 * [Scenarios](#Scenarios)
 * [Hub test building blocks](#Hub-test-building-blocks)
 
+We use the word **Hub** to label hub specific additional test builing blocks.
 
 # A few words on hub and SNM default behaviour
 A hub is an infrastructure element. It accepts TCP connections. A hub is part of each SharkNetMessenger distribution.
