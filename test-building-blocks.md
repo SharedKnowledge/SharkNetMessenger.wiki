@@ -2,7 +2,12 @@ Each test structure is simple: Peers send messages. Other peers are expected to 
 
 Messages can be short, longer or even huge - we have to define what that really means in terms of number of bytes.
 
-From that perspective, it is easy. We need building blocks for testing for
+We need to test if any reasonable variant of connecting, sending, disconnnecting works.
+
+We can even name it like this: CSD or more specific Cab_Sa1_Da_Eb1 which is to be read as: a connects to b, a sends message 1, a disconnects, we expect B to receive message 1.
+
+We need building blocks to test
 * Connection establishment (direct, hub mediated)
-* Sequence of connect/send/disconnnect/ operations in any reasonable variant
-* checking for the expected result
+* Checking for the expected result
+
+We need a well defined set of test sequences. That test set defines what to expect from a certain version of our software.
