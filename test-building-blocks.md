@@ -19,7 +19,7 @@ We need a well defined set of test sequences. That test set defines what to expe
 # Test language
 * C(onnect)ab .. two mandatory parameters labeling two peers. Peer A connects to peer B. Peer B made itself available by e.g. opening a port
 * S(end)a[:message] .. one mandatory parameter labels a peer; optional parameter is one message (default. default message)
-* message->id_len .. id labels the message (default 1), second - message len (default 1). Default message is one byte set to 1
+* message->id_len .. id labels the message (default 1), second - message len (default 1).
 * D(isconnect)ab .. two mandatory parameters labeling two peers. Peer A disconnects from B.
 * E(xpected)a:messageDescriptionList .. a labels one peer
 * messageDescriptionList -> messageDescription[,] * .. comma separated message list
