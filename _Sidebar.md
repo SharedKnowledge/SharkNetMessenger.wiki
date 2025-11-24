@@ -23,11 +23,12 @@
 
 # Field Tests
 * [Intro - we need your help](./Field-tests-‐-Introduction)
-* [Basic Encounter Tests](./Basic-encounter-tests)
-* [Complex Encounter Tests](./Complex-encounter-tests)
-* [Hub Mediated Encounter Tests](./Hub-encounter-tests)
-* PKI Tests
-* Encryption Tests
+* Actual test scenarios
+    * [Basic Encounter Tests](./Basic-encounter-tests)
+    * [Complex Encounter Tests](./Complex-encounter-tests)
+    * [Hub Mediated Encounter Tests](./Hub-encounter-tests)
+    * PKI Tests
+    * Encryption Tests
 * [Test Tool](./test_tool)
 * [Script Generator for Distributed Testing](./Script-Generator-for-Distributed-Testing:-The-ASAP-Engine-Test-Suite)
     * [Supported scenarios (in progress)](./Supported-scenarios-(in-progress))
