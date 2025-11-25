@@ -83,7 +83,7 @@ T stands for true - hub is going to create a new connection as basis for an ASAP
 
 HubTStalling_1000 would be: HT;HCTa;HCTb;Wa;Sa:1;Wa:1000;Sa:2;Wa:1000;Sa:3;Wa:1000;Eb:1;Eb:2;Eb:3
 
-HubTStalling_1000 is the same as HubStalling_1s (1s == 1000 milliseconds)
+HubTStalling_1000 is the same as HubTStalling_1s (1s == 1000 milliseconds)
 
 # Alpha Tested Features
 ## Version 1.0
