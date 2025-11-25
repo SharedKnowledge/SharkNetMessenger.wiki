@@ -1,29 +1,32 @@
 We use the word complex to label the following test scenarios.
 
 * [Scenarios](#Scenarios)
+* [Alpha Tested Features](#alpha-tested-features)
 * [Version 1.0](#version-10)
 
 # A few words
 Basic encounter tests establish a connection once and exchange a message. We need to test system behaviour when a) peer connect and disconnect and b) if routing works as planned).
-
-# Alpha expectations
-## version 1.0
-Gossip functionality is tested. Connection can come an go - the systems works as expected.
-
-We do not bring the no-gossiping features on an aplha level in version 1.0, though.
 
 # Scenarios
 ## Chain
 Their are options to test ASAP routing features. First - an chain of peer is established. A peer on one end of the chain sends a message that is to be received by on the other side of the chain. What would be a useful chain length? Two is already covered by or basic test. Minimum would be three. In that case, there would be just on intermediate peer. Let's introduce a second intermediate peer o be on the safe side.
 
 ### stable connections - chainX
+X shall stand for the number of involved peers. Let's start with 4.
 In shorthand, that would be one basic chain scenario: Cab;Cbc;Ccd;Sa:1;Ed:1
 Peer A connects B, B connects C, C connects D, A sends a message that reaches D over two intermediate peers.
 
 Let's name this scenario complex:chain4
 
+### lock through - chainLTX
+Ship locks shall prevent a ship from sinking when it was hit - let's say - by an iceberg. Works perfect as we know. Thank's Leonardo :)
 
+Lock though describes the process to go from part to another by closing each lock after passing through. We run that lock through scenarion with ASAP: Sa:1;Cab;Dab;Cbc;Dbc;Ccd;Dcd;Ed:1
 
+Apparently, our script generator need to give the system time to do something between a sequence of connects and disconnects. More specifically: Cab;Dab - A must wait a while before it closes the connection.
+
+### mixture
+We could mix those variants - message could partly be locked through, whereas parts of the chain are connected. We do not yet make alpha tests on that configuration.
 
 
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
@@ -83,6 +86,21 @@ The action sequences of the integrated core scenarios will be referred to by the
 | **TC038** | CoreA2_Dis | CoreA2_Dis |
 | **TC039** | CoreA2_Dis | CoreB1_Dis |
 | **TC040** | CoreA2_Dis | CoreB2_Dis |
+
+# Alpha Tested Features
+## version 1.0
+Gossip functionality is tested. Connection can come an go - the systems works as expected. 
+
+We do not bring the no-gossiping features on an aplha level in version 1.0, though.
+
+### Chain4
+Basic tests already cover message exchange between peers on different machines connetced over different networks. Let's reduce the tests efforts. We run alpha tests on Chain4
+
+* all peers running on the same machine (for Windows, Ubuntu and Mac)
+* peers running in the same network - with a mix of Windows and Ubuntu: intermediate peers run on different OS, so are first an last peer in the chain.
+
+### chainLT4
+Same configuration as in Chain4.
 
 # version 2.0
 todo: switching gossip features is essential.
