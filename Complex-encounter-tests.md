@@ -1,7 +1,7 @@
 We use the word complex to label the following test scenarios.
 
 * [Scenarios](#Scenarios)
-* [Version 1.0](#version-1.0)
+* [Version 1.0](#version-10)
 
 # A few words
 Basic encounter tests establish a connection once and exchange a message. We need to test system behaviour when a) peer connect and disconnect and b) if routing works as planned).
