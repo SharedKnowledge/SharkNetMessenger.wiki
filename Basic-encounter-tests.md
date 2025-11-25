@@ -52,4 +52,4 @@ Let's define:
 Lets define our expectations for version 1.0
 The following tests run successfully: 
 
-CS, CS1k, CS100k, CS100M, SC, SC1k, SC100k, SC100M, 
+CS, CS1k, CS100k, CS100M, SC, SC1k, SC100k, SC100M on Windows 11, Ubuntu (todo), Mac (todo)
