@@ -22,7 +22,7 @@
 * TODO
 
 # Field Tests
-* [Intro - we need your help](./Field-tests-‐-Introduction)
+* [The general plan](./Field-tests-‐-Introduction)
 * [Test Building Blocks](./test-building-blocks)
     * [Basic Encounter Tests](./Basic-encounter-tests)
     * [Complex Encounter Tests](./Complex-encounter-tests)
