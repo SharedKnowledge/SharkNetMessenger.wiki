@@ -1,6 +1,7 @@
 * [Hub test structure](#hub-test-structure)
 * [Scenarios](#Scenarios)
 * [Hub test building blocks](#Hub-test-building-blocks)
+* [Alpha Tested Features](#alpha-tested-features)
 
 We use the word **Hub** to label hub specific additional test builing blocks.
 
@@ -63,9 +64,20 @@ Start hub and connect to hub. The actual tests are already described in our ([ba
 |HCFa| Peer A connects hub | A is connected to hub | ```connectHub <ip-address> <port> false```|
 
 # Scenarios
-[TODO].
+A hub seems to replace the intermediate peer in the [star configuration](./Complex-encounter-tests#star). That's not true since a hub has no memory. But we could run a hub beside a full peer. That combination would act like a server. Interesting point we do not discuss here, though.
+
+What is to be tested on the hub? 
+* Does connection establishment works at all?
+* Does the hub maintain longer lasting connections ?
+* How does the hub deal with different message length ?
 
 Like: Hub:HT;Hub:HCTa;Hub:HCTb;Sa;Eb:1
+
+# Alpha Tested Features
+## Version 1.0
+We do Alpha tests only on the new connection == true feature on the hub. (We deal with other issues in the LoRa side. We are not in a hurry here).
+
+
 
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
