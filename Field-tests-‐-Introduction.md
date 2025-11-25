@@ -49,4 +49,4 @@ Thank your very much
 Version 1.0 proofs to be stable in routing in different configurations, on different networks and OS with different messages sizes.
 
 Covered tests:
-[Basic Version 1.0](./Basic-encounter-tests#version-10), [Complex Version 1.0](./Complex-encounter-tests#version-10), [Hub Version 1.0]()
+[Basic Version 1.0](./Basic-encounter-tests#version-10), [Complex Version 1.0](./Complex-encounter-tests#version-10), [Hub Version 1.0](./Hub-encounter-tests#version-10)
