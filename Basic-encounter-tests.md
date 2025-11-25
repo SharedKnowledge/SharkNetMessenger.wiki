@@ -40,4 +40,16 @@ That would be the test plan for Basic:CS
 | 20 | mac | ubuntu | Internet  |
 | 21 | mac | mac | Internet  |
 
+We need the tests for Basic:SC. We also need to test wih different message length. 
 
+Let's define:
+* Small (default message length: 1)
+* Medium: 1000 Byte (appr. 1kbyte)
+* Long: 100,000 Byte (appr. 100kbyte)
+* Very long: 100,000,000 Byte (appr. 100Mbyte)
+
+# Version 1.0 - basic tests
+Lets define our expectations for version 1.0
+The following tests run successfully: 
+
+CS, CS1k, CS100k, CS100M, SC, SC1k, SC100k, SC100M, 
