@@ -24,6 +24,7 @@ We need a well defined set of test sequences. That test set defines what to expe
 * E(xpected)a:messageDescriptionList .. a labels one peer
 * messageDescriptionList -> messageDescription[,] * .. comma separated message list
 * messageDescription -> [!]message .. message is meant to received without leading '!'. It must not be received otherwise.
+* W(ait)a .. one mandatory peer. The CLI does not process further commands on the command line. A wait does not influence any internal thread whatsover.
 
 A test script generator must be aware of synchronisation issues, e.g. tests on received message must wait until the actual message was sent and had enough time to reach receiver. Rule of thumb: Every connect is lead and trailed by a ```wait```. Every send leads to an additional wait on receiver side.
 
