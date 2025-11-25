@@ -54,8 +54,9 @@ Start hub and connect to hub. The actual tests are already described in our ([ba
 ## start a hub
 | Scenario #| Action | Expected Result | Commands |
 | --------- | ------ | ----------------| -------- |
-|HT|Hub is started |Hub running| ```startHub 6907 true; wait 60000; stopHub 6907; exit```|
-|HF|Hub is started |Hub running| ```startHub 6907 false; wait 60000; stopHub 6907; exit```|
+|HT|Hub is started |Hub running| ```startHub <port> true```|
+|HF|Hub is started |Hub running| ```startHub <port> false```|
+|HStop|Hub is started |Hub running| ```stopHub <port>```|
 
 ## connect to hub
 | Scenario #| Action | Expected Result | Commands |
