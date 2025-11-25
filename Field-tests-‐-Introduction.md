@@ -1,3 +1,5 @@
+* [Alpha Tested Features](#alpha-tested-features)
+
 # Introduction
 Thanks for supporting this project by running tests. 
 
@@ -41,3 +43,10 @@ Checking results
 * commit & push
 
 Thank your very much
+
+# Alpha Tested Features
+## Version 1.0
+Version 1.0 proofs to be stable in routing in different configurations, on different networks and OS with different messages sizes.
+
+Covered tests:
+[Basic Version 1.0](./Basic-encounter-tests#version-10), [Complex Version 1.0](./Complex-encounter-tests#version-10), [Hub Version 1.0]()
