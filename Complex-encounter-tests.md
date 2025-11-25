@@ -33,10 +33,10 @@ There is at least an intermediate peer in a chain with a length of at least thre
 ### starX - stable connections
 X shall stand for the number of involved peers. Three is again the minimum number of a reasonable star. Let's start with 4.
 
-In shorthand, that is the four star scenario: Cab;Cbc;Cbd;Sa:1;Sd:2;Eb:1;Ec:1;Ea:2;Ed:1;Eb:2;Ec:2
-Peer A connects B, B connects C and D and becomes the centre of the little infrastructure. A and D send different messages. We expect all peers to receive all messages.
+In shorthand, that is the four star scenario: Cab;Cbc;Cbd;Sa:1;Sd:2;Eb:1;Ec:1;Ed:1;Ea:2;Eb:2;Ec:2
+Peer A connects B, B connects C and D. B becomes the centre of the little infrastructure. A and D send messages. We expect all peers to receive them.
 
-There are variants; A and B could send message before connections are established. That feature is already tested in the basic tests, though. Let's stick to that variant only until we face problems.
+There are variants; A and B could send message before connections are established. That feature is already tested in the basic tests, though. Let's stick only to that variant until we face problems.
 
 # Alpha Tested Features
 ## version 1.0
