@@ -23,6 +23,7 @@
 
 # Field Tests
 * [The general plan](./Field-tests-‐-Introduction)
+    * [Release Plan](./Field-tests-‐-Introduction#alpha-tested-features)
 * [Test Building Blocks](./test-building-blocks)
     * [Basic Encounter Tests](./Basic-encounter-tests)
     * [Complex Encounter Tests](./Complex-encounter-tests)
