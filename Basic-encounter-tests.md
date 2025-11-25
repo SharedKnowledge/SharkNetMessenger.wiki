@@ -1,5 +1,8 @@
 We use the word **basic** to label the following test scenarios.
 
+* [test plan generation](#test-plan-generation)
+* [Alpha Tested Features](#alpha-tested-features)
+
 Two peers exchange a single message in variants.
 
 | Scenario | #bytes | Action Sequence | Expected Result | shorthand | Scripts | Tests |
@@ -48,8 +51,8 @@ Let's define:
 * Long: 100,000 Byte (appr. 100kbyte)
 * Very long: 100,000,000 Byte (appr. 100Mbyte)
 
-# Version 1.0 - basic tests
-Lets define our expectations for version 1.0
-The following tests run successfully: 
+# Alpha Tested Features
+## Version 1.0
+The following scenarios are successfully alpha tested:
 
 CS, CS1k, CS100k, CS100M, SC, SC1k, SC100k, SC100M on Windows 11, Ubuntu (todo), Mac (todo)
