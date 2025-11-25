@@ -1,9 +1,9 @@
+We use the word **Hub** to label hub specific additional test builing blocks.
+
 * [Hub test structure](#hub-test-structure)
 * [Scenarios](#Scenarios)
 * [Hub test building blocks](#Hub-test-building-blocks)
 * [Alpha Tested Features](#alpha-tested-features)
-
-We use the word **Hub** to label hub specific additional test builing blocks.
 
 # A few words on hub and SNM default behaviour
 A hub is an infrastructure element. It accepts TCP connections. A hub is part of each SharkNetMessenger distribution.
@@ -71,13 +71,27 @@ What is to be tested on the hub?
 * Does the hub maintain longer lasting connections ?
 * How does the hub deal with different message length ?
 
-Like: Hub:HT;Hub:HCTa;Hub:HCTb;Sa;Eb:1
+## HubX_Length
+X stands for number of involved peers. We test if a hub can process different message length.
+
+Hub3_1k would be: HT;HCTa;HCTb;HCTc;Wa;Sa:1_1k;Eb:1;Ec:1
+
+A hub is created. Three peers connect. Peer A will send a message. It has to wait until each peer in the scenario had a chance get connected to each other. This works without user (CLI) interaction beyond the scences in the SharkNetMessenger, see above. We expect peers B and C to receive the message.
+
+## HubStalling_X
+X stand for the time interval before a peer sends a new message. Milliseconds is assumed default unit.
+
+HubStalling_1000 would be: HT;HCTa;HCTb;Wa;Sa:1;Wa:1000;Sa:2;Wa:1000;Sa:3;Wa:1000;Eb:1;Eb:2;Eb:3
+
+HubStalling_1000 is the same as HubStalling_1s (1s == 1000 milliseconds)
 
 # Alpha Tested Features
 ## Version 1.0
 We do Alpha tests only on the new connection == true feature on the hub. (We deal with other issues in the LoRa side. We are not in a hurry here).
 
+Hub3 scenario is tested with medium up to very long messages. In short: Hub3_1k, Hub3_100k, Hub3_100M
 
+HubStalling is tested in those variants: HubStalling_1s, HubStalling_1min, HubStalling_10min
 
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
