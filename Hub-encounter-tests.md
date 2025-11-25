@@ -92,7 +92,7 @@ We do Alpha tests only on the new connection == true feature on the hub. (We dea
 
 HubT3 scenario is tested with medium up to very long messages. In short: Hub3_1k, Hub3_100k, Hub3_100M
 
-HubTStalling is tested in those variants: HubStalling_1s, HubStalling_1min, HubStalling_10min
+HubTStalling is tested in those variants: HubTStalling_1s, HubTStalling_1min, HubTStalling_10min
 
 ### Core Scenarios
 | Scenario #| Peer Count | Message | Action Sequence | Expected Result | PeerA | PeerB |
