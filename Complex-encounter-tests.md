@@ -1,7 +1,30 @@
+We use the word complex to label the following test scenarios.
+
+* [Scenarios](#Scenarios)
+* [Version 1.0](#version-1.0)
+
 # A few words
-Basic encounter tests establish a connection once. We need to test more more complex situations in which connections are established, disconnected, re-eastablished. We need to test more complex structures. In essence, we provide more complex test blocks based on the basic building. Hopefully they can help to build even more complex field tests.
+Basic encounter tests establish a connection once and exchange a message. We need to test system behaviour when a) peer connect and disconnect and b) if routing works as planned).
+
+# Alpha expectations
+## version 1.0
+Gossip functionality is tested. Connection can come an go - the systems works as expected.
+
+We do not bring the no-gossiping features on an aplha level in version 1.0, though.
 
 # Scenarios
+## Chain
+Their are options to test ASAP routing features. First - an chain of peer is established. A peer on one end of the chain sends a message that is to be received by on the other side of the chain. What would be a useful chain length? Two is already covered by or basic test. Minimum would be three. In that case, there would be just on intermediate peer. Let's introduce a second intermediate peer o be on the safe side.
+
+### stable connections - chainX
+In shorthand, that would be one basic chain scenario: Cab;Cbc;Ccd;Sa:1;Ed:1
+Peer A connects B, B connects C, C connects D, A sends a message that reaches D over two intermediate peers.
+
+Let's name this scenario complex:chain4
+
+
+
+
 
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
 | --------- | ---------- | --------| --------------- | --------------- | ------|
@@ -60,4 +83,7 @@ The action sequences of the integrated core scenarios will be referred to by the
 | **TC038** | CoreA2_Dis | CoreA2_Dis |
 | **TC039** | CoreA2_Dis | CoreB1_Dis |
 | **TC040** | CoreA2_Dis | CoreB2_Dis |
+
+# version 2.0
+todo: switching gossip features is essential.
 
