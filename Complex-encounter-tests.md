@@ -1,33 +1,40 @@
-We use the word complex to label the following test scenarios.
+We use the word **complex** to label the following test scenarios.
 
 * [Scenarios](#Scenarios)
 * [Alpha Tested Features](#alpha-tested-features)
 * [Version 1.0](#version-10)
 
-# A few words
 Basic encounter tests establish a connection once and exchange a message. We need to test system behaviour when a) peer connect and disconnect and b) if routing works as planned).
 
 # Scenarios
 ## Chain
 Their are options to test ASAP routing features. First - an chain of peer is established. A peer on one end of the chain sends a message that is to be received by on the other side of the chain. What would be a useful chain length? Two is already covered by or basic test. Minimum would be three. In that case, there would be just on intermediate peer. Let's introduce a second intermediate peer o be on the safe side.
 
-### stable connections - chainX
+### chainX - stable connections
 X shall stand for the number of involved peers. Let's start with 4.
-In shorthand, that would be one basic chain scenario: Cab;Cbc;Ccd;Sa:1;Ed:1
+In shorthand, that would be one basic chain scenario: Cab;Cbc;Ccd;Sa:1;Eb:1;Ec:1;Ed:1
 Peer A connects B, B connects C, C connects D, A sends a message that reaches D over two intermediate peers.
 
 Let's name this scenario complex:chain4
 
-### lock through - chainLTX
+### chainLTX - lock through 
 Ship locks shall prevent a ship from sinking when it was hit - let's say - by an iceberg. Works perfect as we know. Thank's Leonardo :)
 
-Lock though describes the process to go from part to another by closing each lock after passing through. We run that lock through scenarion with ASAP: Sa:1;Cab;Dab;Cbc;Dbc;Ccd;Dcd;Ed:1
+Lock though describes the process to go from part to another by closing each lock after passing through. We run that lock through scenarion with ASAP: Sa:1;Cab;Dab;Cbc;Dbc;Ccd;Dcd;Eb:1;Ec:1;Ed:1
 
 Apparently, our script generator need to give the system time to do something between a sequence of connects and disconnects. More specifically: Cab;Dab - A must wait a while before it closes the connection.
 
 ### mixture
 We could mix those variants - message could partly be locked through, whereas parts of the chain are connected. We do not yet make alpha tests on that configuration.
 
+## Star
+There is at least an intermediate peer in a chain with a length of at least three. Chain test assure that routing in one direction works. Let's assure that a intermediate peer can route message to more than one peer.
+
+### starX - stable connections
+X shall stand for the number of involved peers. Three is again the minimum number of a reasonable star. Let's start with 4.
+
+In shorthand, that would be a variant of a four star scenario: Cab;Cbc;Cbd;Sa:1;Sd:2;Eb:1;Ec:1;Ea:2;Ed:1;Eb:2;Ec:2
+Peer A connects B, B connects C and D and becomes the centre of the little infrastructure. A and D send different messages. We expect all peers to receive all messages.
 
 # Alpha Tested Features
 ## version 1.0
@@ -42,6 +49,9 @@ Basic tests already cover message exchange between peers on different machines c
 * peers running in the same network - with a mix of Windows and Ubuntu: intermediate peers run on different OS, so are first an last peer in the chain.
 
 ### ChainLT4
+Same configuration as in Chain4.
+
+### Star4
 Same configuration as in Chain4.
 
 # version 2.0
