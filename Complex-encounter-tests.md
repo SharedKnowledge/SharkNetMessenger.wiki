@@ -29,6 +29,25 @@ Apparently, our script generator need to give the system time to do something be
 We could mix those variants - message could partly be locked through, whereas parts of the chain are connected. We do not yet make alpha tests on that configuration.
 
 
+# Alpha Tested Features
+## version 1.0
+Gossip functionality is tested. Connection can come an go - the systems works as expected. 
+
+We do not bring the no-gossiping features on an aplha level in version 1.0, though.
+
+### Chain4
+Basic tests already cover message exchange between peers on different machines connetced over different networks. Let's reduce the tests efforts. We run alpha tests on Chain4
+
+* all peers running on the same machine (for Windows, Ubuntu and Mac)
+* peers running in the same network - with a mix of Windows and Ubuntu: intermediate peers run on different OS, so are first an last peer in the chain.
+
+### ChainLT4
+Same configuration as in Chain4.
+
+# version 2.0
+todo: switching gossip features is essential.
+
+
 | Scenario | #Peers | Message | Action Sequence | Expected Result | Scripts |
 | --------- | ---------- | --------| --------------- | --------------- | ------|
 |CoreA1_Dis | 2 | char | [Core_A1](#TCP_Chain#Core_Scenarios); A disconnects from B;  [Core_A1](#Core_Scenarios). | B received 2 messages | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/blob/master/alpha_testing/testScripts/TCPCoreA1_Dis/v1/)|
@@ -86,22 +105,4 @@ The action sequences of the integrated core scenarios will be referred to by the
 | **TC038** | CoreA2_Dis | CoreA2_Dis |
 | **TC039** | CoreA2_Dis | CoreB1_Dis |
 | **TC040** | CoreA2_Dis | CoreB2_Dis |
-
-# Alpha Tested Features
-## version 1.0
-Gossip functionality is tested. Connection can come an go - the systems works as expected. 
-
-We do not bring the no-gossiping features on an aplha level in version 1.0, though.
-
-### Chain4
-Basic tests already cover message exchange between peers on different machines connetced over different networks. Let's reduce the tests efforts. We run alpha tests on Chain4
-
-* all peers running on the same machine (for Windows, Ubuntu and Mac)
-* peers running in the same network - with a mix of Windows and Ubuntu: intermediate peers run on different OS, so are first an last peer in the chain.
-
-### chainLT4
-Same configuration as in Chain4.
-
-# version 2.0
-todo: switching gossip features is essential.
 
