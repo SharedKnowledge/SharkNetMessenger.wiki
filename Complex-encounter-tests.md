@@ -20,9 +20,9 @@ Let's name this scenario complex:chain4
 ### chainLTX - lock through 
 Ship locks shall prevent a ship from sinking when it was hit - let's say - by an iceberg. Works perfectly as we know also thank's Leonardo DiCaprio:)
 
-Lock though describes the process to go from part to another by closing each lock after passing through. We run that lock through scenarion with ASAP: Sa:1;Cab;Dab;Cbc;Dbc;Ccd;Dcd;Eb:1;Ec:1;Ed:1
+Lock through describes the process to go from part to another by closing each lock after passing through. We run that lock through scenarion with ASAP: Sa:1;Cab;Dab;Cbc;Dbc;Ccd;Dcd;Eb:1;Ec:1;Ed:1
 
-Apparently, our script generator need to give the system time to do something between a sequence of connects and disconnects. More specifically: Cab;Dab - A must wait a while before it closes the connection.
+Apparently, our script generator needs to give the system time to do something between a sequence of connects and disconnects. More specifically: Cab;Dab - There is always an implicit Wa; We could also define that any C is followed by a wait period... not a topic of that page, though.
 
 ### mixture
 We could mix those variants - message could partly be locked through, whereas parts of the chain are connected. We do not yet make alpha tests on that configuration.
