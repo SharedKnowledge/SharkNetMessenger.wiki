@@ -18,7 +18,7 @@ Peer A connects B, B connects C, C connects D, A sends a message that reaches D 
 Let's name this scenario complex:chain4
 
 ### chainLTX - lock through 
-Ship locks shall prevent a ship from sinking when it was hit - let's say - by an iceberg. Works perfect as we know. Thank's Leonardo :)
+Ship locks shall prevent a ship from sinking when it was hit - let's say - by an iceberg. Works perfectly as we know also thank's Leonardo DiCaprio:)
 
 Lock though describes the process to go from part to another by closing each lock after passing through. We run that lock through scenarion with ASAP: Sa:1;Cab;Dab;Cbc;Dbc;Ccd;Dcd;Eb:1;Ec:1;Ed:1
 
