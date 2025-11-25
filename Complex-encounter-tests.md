@@ -36,7 +36,7 @@ X shall stand for the number of involved peers. Three is again the minimum numbe
 In shorthand, that is the four star scenario: Cab;Cbc;Cbd;Sa:1;Sd:2;Eb:1;Ec:1;Ea:2;Ed:1;Eb:2;Ec:2
 Peer A connects B, B connects C and D and becomes the centre of the little infrastructure. A and D send different messages. We expect all peers to receive all messages.
 
-There a variants; A and B could send message before connections are established. That feature is already tested in the basic tests, though. Let's stick to that variant only until we face problems.
+There are variants; A and B could send message before connections are established. That feature is already tested in the basic tests, though. Let's stick to that variant only until we face problems.
 
 # Alpha Tested Features
 ## version 1.0
@@ -44,16 +44,18 @@ Gossip functionality is tested. Connection can come an go - the systems works as
 
 We do not bring the no-gossiping features on an aplha level in version 1.0, though.
 
-### Chain4
+We run all tests with a message length of 1kBytes.
+
+### Chain4_1k
 Basic tests already cover message exchange between peers on different machines connetced over different networks. Let's reduce the tests efforts. We run alpha tests on Chain4
 
 * all peers running on the same machine (for Windows, Ubuntu and Mac)
 * peers running in the same network - with a mix of Windows and Ubuntu: intermediate peers run on different OS, so are first an last peer in the chain.
 
-### ChainLT4
+### ChainLT4_1k
 Same configuration as in Chain4.
 
-### Star4
+### Star4_1k
 Same configuration as in Chain4.
 
 # version 2.0
