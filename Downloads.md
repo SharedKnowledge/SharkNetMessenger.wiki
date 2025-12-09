@@ -6,7 +6,7 @@ Minor number - Reasonable changes in a major version. Maybe some improvements in
 
 Bugrelease - we fix bugs and produce release from time to time. Nothing big but it get's (hopefully) better with each version.
 
-Here are tested combinations for programmer libs - a target library in a certain version requires libs in versions..
+Here are tested combinations for programmer libs - a target library in a certain version requires libs in versions.
 
 | target name | version | ASAPJava | ASAPHub | SharkPeer | SharkPKI | 
 | ----------- | ------- | -------- | ------- | --------- | -------- |
