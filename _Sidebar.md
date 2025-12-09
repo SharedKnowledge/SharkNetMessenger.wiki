@@ -18,6 +18,9 @@
 * [How to use](./How-to-use)
 * [Command Page](./Command-Page)
 
+# Downloads
+* [Downloads / Compatibilities](./home)
+
 # CLI - User Guide
 * TODO
 
