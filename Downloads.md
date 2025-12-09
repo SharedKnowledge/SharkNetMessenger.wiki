@@ -15,6 +15,8 @@ Here are tested combinations for programmer libs - a target library in a certain
 | SharkPKI | [0.1.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0)| [0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) | x | [0.2.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0) | x |
 | SharkMessenger | -| - | - | - | - |
 
+SharkMessenger was started as integration test. Command Line Interface (CLI) is essential to run more complex and distributed test. It is not meant to become a end-user-application. It is fully functional but more a developer tool. We will publish a lib as basis for better GUIs. 
+
 Apps come in a bundle - meaning all required libs are part of the jar. This table is just for information.
 | app name | version | ASAPJava | ASAPHub | SharkPeer | SharkPKI | 
 | -------- | ------- | -------- | ------- | --------- | -------- |
