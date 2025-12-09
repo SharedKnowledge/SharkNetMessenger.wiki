@@ -12,3 +12,5 @@ Here are tested combinations:
 | ---------------- | --------------------- |
 | [Hub 0.2.0](https://github.com/SharedKnowledge/ASAPHub/releases/tag/0.2.0) | [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) |
 | [SharkPeer 0.2.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0) | [Hub 0.2.0](https://github.com/SharedKnowledge/ASAPHub/releases/tag/0.2.0), [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) |
+| [SharkPKI 0.1.0](https://github.com/SharedKnowledge/SharkPKI/releases/tag/0.1.0) | [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) |
+
