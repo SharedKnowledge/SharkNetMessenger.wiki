@@ -16,8 +16,7 @@ Here are tested combinations for programmer libs - a target library in a certain
 | SharkMessenger | -| - | - | - | - |
 
 Apps come in a bundle - meaning all required libs are part of the jar. This table is just for information.
-
-|  app version | used libs/version |
-| ------------ | --------------- |
-| [SharkNetMessenger 0.1.0 CLI](https://github.com/SharedKnowledge/SharkNetMessenger/releases/tag/0.1.0_cli) | ASAPJava 0.9.0, ASAPHub 0.2.0, SharkPKI 0.1.0, SharkPeer 0.2.0 |
+| app name | version | ASAPJava | ASAPHub | SharkPeer | SharkPKI | 
+| -------- | ------- | -------- | ------- | --------- | -------- |
+| SharkNetMessenger CLI | [0.1.0](https://github.com/SharedKnowledge/SharkNetMessenger/releases/tag/0.1.0_cli) | 0.9.0 | 0.2.0 | 0.2.0 | 0.1.0 |
 
