@@ -19,7 +19,7 @@
 * [Command Page](./Command-Page)
 
 # Downloads
-* [Downloads / Compatibilities](./home)
+* [Downloads / Compatibilities](./Downloads)
 
 # CLI - User Guide
 * TODO
