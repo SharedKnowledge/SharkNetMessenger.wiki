@@ -6,14 +6,14 @@ Minor number - Reasonable changes in a major version. Maybe some improvements in
 
 Bugrelease - we fix bugs and produce release from time to time. Nothing big but it get's (hopefully) better with each version.
 
-Here are tested combinations for programmer libs:
+Here are tested combinations for programmer libs - a target library in a certain version requires libs in versions..
 
-| lib version | required libs versions |
-| ----------- | ---------------------- |
-| [Hub 0.2.0](https://github.com/SharedKnowledge/ASAPHub/releases/tag/0.2.0) | [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) |
-| [SharkPeer 0.2.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0) | [Hub 0.2.0](https://github.com/SharedKnowledge/ASAPHub/releases/tag/0.2.0), [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) |
-| [SharkPKI 0.1.0](https://github.com/SharedKnowledge/SharkPKI/releases/tag/0.1.0) | [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0), [SharkPeer 0.2.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0) |
-
+| target name | version | ASAPJava | ASAPHub | SharkPeer | SharkPKI | 
+| ----------- | ------- | -------- | ------- | --------- | -------- |
+| ASAPHub | [0.2.0](https://github.com/SharedKnowledge/ASAPHub/releases/tag/0.2.0)| [0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) | x | x | x |
+| SharkPeer | [0.2.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0)| [0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) | [0.2.0](https://github.com/SharedKnowledge/ASAPHub/releases/tag/0.2.0) | x | x |
+| SharkPKI | [0.1.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0)| [0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) | x | [0.2.0](https://github.com/SharedKnowledge/SharkPeer/releases/tag/0.2.0) | x |
+| SharkMessenger | -| - | - | - | - |
 
 Apps come in a bundle - meaning all required libs are part of the jar. This table is just for information.
 
