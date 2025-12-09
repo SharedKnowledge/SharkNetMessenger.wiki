@@ -1,6 +1,14 @@
+Version number have three parts: major.minor.buglevel
 
+Major number describes major changes - different major version might not be compatible. Version with same major number are compatible, though.
 
-| target / version | required libs/version |
+Minor number - Reasonable changes in a major version. Maybe some improvements in performance, reliability etc. are made. Anyway, somebody decided that something deserves a higher number.
+
+Bugrelease - we fix bugs and produce release from time to time. Nothing big but it get's (hopefully) better with each version.
+
+Here are tested combinations: 
+
+| target/version | used libs/version |
 | ---------------- | --------------------- |
 | [Hub 0.2.0](https://github.com/SharedKnowledge/ASAPHub/releases/tag/0.2.0) | [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) |
 | [SharkPeer 0.2.0] | [ASAPJava 0.9.0](https://github.com/SharedKnowledge/ASAPJava/releases/tag/0.9.0) |
