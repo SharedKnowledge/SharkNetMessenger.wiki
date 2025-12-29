@@ -1,6 +1,20 @@
 We need field tests in the real world. That#s the general picture: An **orchestrator** peer is fed with a number of scripts which are meant to be be performed by **tester** peers. Each **test cases** is described with a JSON file split into two sections: A mandatory section contains the actual scripts. An optional seconds section describes requirements for peer's environment, like operating system and its version. 
 
-Here is an example:
+# Process and commands
+We need at least three SNM peers. One peer will act as orchestrator. It must provide an open port for its tester peers.
+Start a tester peer e.g. like this
+```
+orchestrate csTestCase.json;openTCP 2222
+```
+
+Tester peers must first connect to an orchestrator and send their intent to act as tester peer, e.g. like this:
+```
+connect <orchestrator-ip-address> 2222: scriptRQ
+```
+
+```scriptRQ``` send a message providing operating system and version to the orchestrator. The orchestrator will launch a new test case whenever enough fitting tester peers sent a script request.
+
+```csTestCase.json``` could look e.g. like this
 ```
 {
 "PeerRequirements": 
@@ -14,22 +28,38 @@ Here is an example:
 }
 ```
 
-This test case file describes a [basic CS scenario](./Basic-encounter-tests). Obviously, we have a synchronisation problem. Both peers have to start more or less at the same time. 
+This test case file describes a [basic CS scenario](./Basic-encounter-tests). There are no specific requirements defined for the tester peers' environment. Two scripts are defined to be run by both tester peers. 
 
-The **orchestrator** adds a few command before at at the end of each script.
+## Sending test scripts
+The orchestrator adds a few command to each script to solve a few problems:
+1. Tester peer process would not stop in case of a failure. A failed test would leave an orphan process in the machine.
+2. Tester peer process should stop immediately after running a test case.
+3. All test peer must start (more or less) simultaneously. 
 
-A ```timeBomb``` is added as the very first command. It assures that no tester peer process runs for eternity in case of a failure. Each tester peer process is killed after appr. 20 minutes.
+A ```timeBomb``` command (of appr. 20 minutes - check the actual implementation) is added as the very first command to each script. It prevents a tester peer process to run forever.
 
-A ```block``` command follows. The orchestrator sends a corresponding ```release``` when all scripts are delivered.
+An ```exit``` command is added at the end of the scripts to ensure that the a tester peer process immediately ends after a successful proformance of a test case. It doesn't hurt if a test case script already ends with an ```exit```. The additional ```exit``` will not be performed.
 
-An ```exit``` command is added at the end of the scripts to ensure that the a tester peer process immediately ends after a successful proformance of a test case. 
+SNM peers can be synchronised with ```block/release``` commands. The orchestrator adds the following commands directly before the original test case script: ```connectTCP <orchestrator-ip-address> <port>; release <definedByOrchestrator_1>; block <definedByOrchestrator_1>;```
 
-# Process and command
-We need at least three SNM peers. One peer will act as orchestrator. An orchestrator is initiated by 
+## Running test scripts
+A SNM peer becomes a potential tester peer after issuing a ```scriptRQ```. It will read and perform a test script send by an orchestrator. Yes, that sounds like a trojan horse and it is. That's the reason why all those test related CLI commands are **not** part of the SNM library for building real SNM user interfaces. 
 
+Following our example, a tester peer would receive a script like this:
 ```
-orchestrate <test case files>
+timeBomb 1200000; 
+connectTCP <orchestrator-ip-address> <orchestratorPort>; release csTestCase_block_p1; block csTestCase_block_release;
+connectTCP localhost 4444;release CS;sendMessage HiFromAlice;lsMessages;
+exit;
 ```
 
-Tester peers
+We can see the actual test script in the middle of the script. 
 
+A tester peer starts a new **process** (not a thread). This process starts a new JVM running the SharkNetMessenger jar file fed with the received script. This process will first set a timeBomb. 
+
+It connects to the orchestrator, sends a release and waits to be released from a block. The orchestrator will receive release messages from each involved peers. Orchestrator sends a release once it received messages from all involved tester peers. 
+
+Tests peers process will start more or less simultaneously and perform the actual test case script. The tester peer process comes to an end either by reaching ```exit``` or by being ended fro the ```timeBomb```.
+
+## Collecting logs
+[TODO]
