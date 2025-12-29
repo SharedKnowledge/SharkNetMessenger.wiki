@@ -4,12 +4,12 @@ We need field tests in the real world. That#s the general picture: An **orchestr
 We need at least three SNM peers. One peer will act as orchestrator. It must provide an open port for its tester peers.
 Start a tester peer e.g. like this
 ```
-orchestrate csTestCase.json;openTCP 2222
+orchestrate csTestCase.json; openTCP 2222
 ```
 
 Tester peers must first connect to an orchestrator and send their intent to act as tester peer, e.g. like this:
 ```
-connect <orchestrator-ip-address> 2222: scriptRQ
+connect <orchestrator-ip-address> 2222; scriptRQ
 ```
 
 ```scriptRQ``` send a message providing operating system and version to the orchestrator. The orchestrator will launch a new test case whenever enough fitting tester peers sent a script request.
