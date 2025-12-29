@@ -12,7 +12,7 @@ Tester peers must first connect to an orchestrator and send their intent to act 
 connect <orchestrator-ip-address> 2222; scriptRQ
 ```
 
-```scriptRQ``` send a message providing operating system and version to the orchestrator. The orchestrator will launch a new test case whenever enough fitting tester peers sent a script request.
+```scriptRQ``` requests a test case script. A message is sent providing operating system and version of test peer's host system. The orchestrator will launch a new test case whenever enough fitting tester peers sent a script request.
 
 ```csTestCase.json``` could look e.g. like this
 ```
