@@ -48,7 +48,7 @@ A SNM peer becomes a potential tester peer after issuing a ```scriptRQ```. It wi
 Following our example, a tester peer would receive a script like this:
 ```
 timeBomb 1200000; 
-connectTCP <orchestrator-ip-address> <orchestratorPort>; release csTestCase_block_p1; block csTestCase_block_release;
+connectTCP <orchestrator-ip-address> <orchestratorPort>; release test#42_B_P1; block test#42_R;
 connectTCP localhost 4444;release CS;sendMessage HiFromAlice;lsMessages;
 exit;
 ```
