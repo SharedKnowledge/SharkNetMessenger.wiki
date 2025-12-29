@@ -57,7 +57,9 @@ We can see the actual test script in the middle of the script.
 
 A tester peer starts a new **process** (not a thread). This process starts a new JVM running the SharkNetMessenger jar file fed with the received script. This process will first set a timeBomb. 
 
-It connects to the orchestrator, sends a release and waits to be released from a block. The orchestrator will receive release messages from each involved peers. Orchestrator sends a release once it received messages from all involved tester peers. 
+It connects to the orchestrator, sends a release and waits to be released from a block. Note, the sent release is peer specific, the block is not. 
+
+The orchestrator waits for releasemessages from each involved peers. At some moment, is will receive the message from the last remaing peer. In that moment, it sends a release messages to all. Those messages are sent over an existing TCP connection. We cannot predict the order in which that release reaches each peer. We have a race condition that cannot be solved be the orchestrator. It can only assure that the scripts start _more or less_ in the same moment. **Test case script designers must have this in mind and decide whether this can cause a problem.**
 
 Tests peers process will start more or less simultaneously and perform the actual test case script. The tester peer process comes to an end either by reaching ```exit``` or by being ended fro the ```timeBomb```.
 
