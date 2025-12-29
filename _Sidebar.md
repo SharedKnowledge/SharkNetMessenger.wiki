@@ -22,7 +22,7 @@
 * [Downloads / Compatibilities](./Downloads)
 
 # CLI - User Guide
-* TODO
+* [Orchestrated Tests](./orchestrated-tests)
 
 # Field Tests
 * [The general plan](./Field-tests-‐-Introduction)
