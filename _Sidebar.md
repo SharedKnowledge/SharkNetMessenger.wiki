@@ -22,7 +22,16 @@
 * [Downloads / Compatibilities](./Downloads)
 
 # CLI - User Guide
-* [Orchestrated Tests](./orchestrated-tests)
+* Basic peer management
+* Managing persons
+* Managing Certificates (PKI)
+* De/Encrypting external files
+* TCP connection handling
+* Messaging
+* Hub management
+* Hub access management
+* Encounter management
+* [Orchestrated Test Support](./orchestrated-tests)
 
 # Field Tests
 * [The general plan](./Field-tests-‐-Introduction)
