@@ -18,15 +18,20 @@ connect <orchestrator-ip-address> 2222; scriptRQ
 ```
 {
 "PeerRequirements": 
-[
+[ 
+"1":
 {
 "osName": "Win",
 "osVersion": "11",
 },
-{
-"osName": "Ubuntu",
+"2": {
+"osName": "Win",
+"osVersion": "11",
 }
 ]
+,
+"testname": "cs1",
+"maxDurationInMS": "120000",
 
 "Scripts": 
 [
