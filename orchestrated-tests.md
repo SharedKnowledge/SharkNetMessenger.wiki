@@ -18,7 +18,15 @@ connect <orchestrator-ip-address> 2222; scriptRQ
 ```
 {
 "PeerRequirements": 
-[]
+[
+{
+"osName": "Win",
+"osVersion": "11",
+},
+{
+"osName": "Ubuntu",
+}
+]
 
 "Scripts": 
 [
@@ -28,7 +36,7 @@ connect <orchestrator-ip-address> 2222; scriptRQ
 }
 ```
 
-This test case file describes a [basic CS scenario](./Basic-encounter-tests). There are no specific requirements defined for the tester peers' environment. Two scripts are defined to be run by both tester peers. 
+This test case file describes a [basic CS scenario](./Basic-encounter-tests). A peer running in a windows 11 environment is meant to run script one. Script 2 is to be performed by a peer running on ubuntu - no constraints on the actual version. 
 
 ## Sending test scripts
 The orchestrator adds a few command to each script to solve a few problems:
