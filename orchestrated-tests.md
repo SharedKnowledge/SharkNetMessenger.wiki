@@ -41,7 +41,7 @@ connect <orchestrator-ip-address> 2222; scriptRQ
 }
 ```
 
-This test case file describes a [basic CS scenario](./Basic-encounter-tests). A peer running in a windows 11 environment is meant to run script one. Script 2 is to be performed by a peer running on ubuntu - no constraints on the actual version. 
+This test case file describes a [basic CS scenario](./Basic-encounter-tests). A peer running in a windows 11 environment is meant to run script one. Script 2 is to be performed by a peer running on ubuntu - no constraints on the actual version. This test is labled ```cs1``` which makes it easier to find related log-files. Its maximum duration is set to 120,000 milliseconds which are 20 minutes.
 
 ## Sending test scripts
 The orchestrator adds a few command to each script to solve a few problems:
