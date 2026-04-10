@@ -88,8 +88,6 @@ can be found in CommandListToFile.java. Some newer classes use references and co
 basic_testing/
 ├── .runs/
 │   └── macAlone/
-├── basic/
-├── complex/
 ├── errorlog.txt
 ├── eval.txt
 ├── kill_shark_processes.sh
@@ -114,3 +112,5 @@ basic_testing/
 │   └── (empty)
 └── testresults_*.zip
 ```
+
+- macAlone: meaning a single Mac local test. This would be modified in the script in a different setting (export $TEST_ENV in prepAndExecute.sh)
