@@ -81,3 +81,34 @@ can be found in CommandListToFile.java. Some newer classes use references and co
 3. execute: ./prepAndExecute.sh
 4. wait for the processes to terminate
 5. check eval.txt for results!
+
+## Example folder structure after a test run:
+
+basic_testing/
+├── .runs/
+│   └── macAlone/
+├── basic/
+├── complex/
+├── errorlog.txt
+├── eval.txt
+├── kill_shark_processes.sh
+├── prepAndExecute.sh
+├── runHubCoreScenario.sh
+├── runSingleScenario.sh
+├── runSingleScenarioTerminals.sh
+``````├── runTCPCoreScenario.sh
+``````├── scriptgenerator.jar
+``````├── SharkNetMessengerCLI.jar
+``````├── testRuns/
+``````│   ├── CHAINLTX/
+``````│   ├── CHAINX/
+``````│   ├── CS/
+``````│   ├── HUBTX_LENGTH/
+``````│   ├── HUBT_STALLING/
+``````│   ├── SC/
+``````│   ├── STARXCS/
+``````│   ├── STARXSC/
+``````│   └── scriptgenerator_output_*.zip
+``````├── testRunsFailed/
+│   └── (empty)
+└── testresults_*.zip
