@@ -84,6 +84,7 @@ can be found in CommandListToFile.java. Some newer classes use references and co
 
 ## Example folder structure after a test run:
 
+```
 basic_testing/
 ├── .runs/
 │   └── macAlone/
@@ -96,19 +97,20 @@ basic_testing/
 ├── runHubCoreScenario.sh
 ├── runSingleScenario.sh
 ├── runSingleScenarioTerminals.sh
-``````├── runTCPCoreScenario.sh
-``````├── scriptgenerator.jar
-``````├── SharkNetMessengerCLI.jar
-``````├── testRuns/
-``````│   ├── CHAINLTX/
-``````│   ├── CHAINX/
-``````│   ├── CS/
-``````│   ├── HUBTX_LENGTH/
-``````│   ├── HUBT_STALLING/
-``````│   ├── SC/
-``````│   ├── STARXCS/
-``````│   ├── STARXSC/
-``````│   └── scriptgenerator_output_*.zip
-``````├── testRunsFailed/
+├── runTCPCoreScenario.sh
+├── scriptgenerator.jar
+├── SharkNetMessengerCLI.jar
+├── testRuns/
+│   ├── CHAINLTX/
+│   ├── CHAINX/
+│   ├── CS/
+│   ├── HUBTX_LENGTH/
+│   ├── HUBT_STALLING/
+│   ├── SC/
+│   ├── STARXCS/
+│   ├── STARXSC/
+│   └── scriptgenerator_output_*.zip
+├── testRunsFailed/
 │   └── (empty)
 └── testresults_*.zip
+```
