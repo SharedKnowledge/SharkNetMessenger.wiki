@@ -86,6 +86,11 @@ HubTStalling_1000 would be: HT;HCTa;HCTb;Wa;Sa:1;Wa:1000;Sa:2;Wa:1000;Sa:3;Wa:10
 
 HubTStalling_1000 is the same as HubTStalling_1s (1s == 1000 milliseconds)
 
+| Scenario | #bytes | Action Sequence | Expected Result | shorthand | Scripts |
+| -------- | -------| --------------- | --------------- | --------- | ------- |
+|HubTStalling_(x) | 1024 | A hub is started. Peers A and B establish a connection with the hub. Peer A sends 3 messages, each after a defined wait. | Peer B receives the message. |  HT;HCTa;HCTb;Wa:(x);Sa:1;Wa:(x);Sa:2;Wa:(x);Sa:3;Wa:(x);Eb:1;Eb:2;Eb:3| [v1](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/basic_testing/hub/HUBT_STALLING_)| 
+|HubT_Length | 1024 | A hub is started. Peers A, B and C establish a connection with the hub. Peer A sends a message. | Peers B and C receive the message | HT;HCTa;HCTb;HCTc;Wa;Sa:1_1k;Eb:1;Ec:1 | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/basic_testing/hub/HUBTX_LENGTH_) |
+
 # Alpha Tested Features
 ## Version 1.0
 We do Alpha tests only on the new connection == true feature on the hub. (We deal with other issues in the LoRa side. We are not in a hurry here).
