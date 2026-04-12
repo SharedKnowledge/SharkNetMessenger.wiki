@@ -38,6 +38,15 @@ Peer A connects B, B connects C and D. B becomes the centre of the little infras
 
 There are variants; A and B could send message before connections are established. That feature is already tested in the basic tests, though. Let's stick only to that variant until we face problems.
 
+
+
+| Scenario | #bytes | Action Sequence | Expected Result | shorthand | Scripts |
+| -------- | -------| --------------- | --------------- | --------- | ------- |
+|ChainX | 1024 | A opens port, B, C, D, ... connect to previous peer, A sends a message. | All peers strarting from B receive the message. | Cab;Cbc;Ccd;Sa:1;Eb:1;Ec:1;Ed:1 | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/basic_testing/complex/CHAINX_)| 
+|ChainLTX | 1024 | A sends message, B connects to A, B disconnects from A, C connects to B, C disconnects from B, D connects to C, D disconnects from C | Peers starting from B receive the message | Sa:1;Cab;Dab;Cbc;Dbc;Ccd;Dcd;Eb:1;Ec:1;Ed:1 | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/basic_testing/complex/CHAINLTX_) |
+| StarXCS | 1024 | Peer A connects B, B connects C and D.  A and D send messages. | All peers receive the messages | Cab;Cbc;Cbd;Sa:1;Sd:2;Eb:1;Ec:1;Ed:1;Ea:2;Eb:2;Ec:2 | [v1](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/basic_testing/complex/STARXCS_)
+|StarXSC | 1024 | A and D send messages. Peer A connects B, B connects C and D. | All peers receive the messages |Sa:1;Sd:2;Cab;Cbc;Cbd;Eb:1;Ec:1;Ed:1;Ea:2;Eb:2;Ec:2| [v1](https://github.com/SharedKnowledge/SharkNetMessenger/tree/master/basic_testing/complex/STARXSC_) |
+
 # Alpha Tested Features
 ## version 1.0
 Gossip functionality is tested. Connection can come an go - the systems works as expected. 
